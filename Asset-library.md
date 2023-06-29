@@ -1,0 +1,12 @@
+In the asset library you can see assets that are available to add to your workspace and use for your own simulations. There are three categories of assets available here:
+* **Robots**: any kind of robots, including land, aerial and aquatic ones.
+* **Environments**: assets that you can use to serve as worlds for your simulation.
+* **Components**: assets that are neither Robots nor Environments. These can be for instance navigation solutions, bringup scripts or other custom ROS2 packages.
+
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/asset_library.png"  width="900">
+
+&nbsp;
+
+You can sort the list of assets by name or added date. You can also filter by licence type, source and complexity. 
+
+Select the assets you want to add by clicking on them. Unselect an asset by clicking on it again. You can select multiple assets and multiple types of assets. Finally click on the **Add selected assets** field at the bottom to add them to your workspace.
