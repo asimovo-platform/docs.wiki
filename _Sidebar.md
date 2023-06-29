@@ -1,4 +1,4 @@
-# Tutorials
+## [Tutorials](https://github.com/asimovo-platform/docs/wiki)
 
 1. [Getting started](https://github.com/asimovo-platform/docs/wiki/Getting-started)
 2. Workspaces
