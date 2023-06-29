@@ -12,7 +12,7 @@ Table of Contents:
 3. Projects
 4. Workspaces
 5. Asset management
-6. Configuring and starting a simulation
+6. Simulations
 7. Results
 
 For more information please visit our website [https://asimovo.com/](https://asimovo.com/) or contact us by email on [info@asimovo.com](info@asimovo.com)
