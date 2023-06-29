@@ -11,8 +11,16 @@ Table of Contents:
 2. Dashboard
 3. Projects
 4. Workspaces
-5. Asset management
+5. Assets
+
+   5.1 [Asset library](https://github.com/asimovo-platform/docs/wiki/Asset-library)
+
+   5.2 Create new asset
+
 6. Simulations
+
+   6.1 Create new simulation
+
 7. Results
 
 For more information please visit our website [https://asimovo.com/](https://asimovo.com/) or contact us by email on [info@asimovo.com](info@asimovo.com)
