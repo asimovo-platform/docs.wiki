@@ -10,7 +10,7 @@ Table of Contents:
 1. [Getting started](https://github.com/asimovo-platform/docs/wiki/Getting-started)
 2. Dashboard
 3. Projects
-4. Workspaces
+4. [Workspaces](https://github.com/asimovo-platform/docs/wiki/Workspaces)
 5. Assets
 
    5.1 [Asset library](https://github.com/asimovo-platform/docs/wiki/Asset-library)
