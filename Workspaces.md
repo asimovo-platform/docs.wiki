@@ -19,7 +19,7 @@ You can add new assets to your workspace by clicking on the **New Asset** button
 
 &nbsp;
 
-For more information about assets please visit the page [Assets](https://github.com/asimovo-platform/docs/wiki/Assets)
+For more information about assets please visit the page [Assets](https://github.com/asimovo-platform/docs/wiki/Assets).
 
 &nbsp;
 
@@ -35,6 +35,8 @@ By selecting a configuration a page opens where you can see more details about t
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/simulation_configuration_details.png"  width="800">
 
 &nbsp;
+
+For more information about Simulation please visit the page [Simulations](https://github.com/asimovo-platform/docs/wiki/Simulations).
 
 &nbsp;
 
