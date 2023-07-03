@@ -1,1 +1,1 @@
-Assets
+The Asimovo Asset is a packaging and deployment format for all simulation resources used within the Asimovo Cloud Platform. In short, every simulation resource is handled as an asset. This includes robots, environments, control systems, sensors, and scenarios.
