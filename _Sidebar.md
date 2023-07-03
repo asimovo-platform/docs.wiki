@@ -4,7 +4,7 @@
 2. Dashboard
 3. Projects
 4. [Workspaces](https://github.com/asimovo-platform/docs/wiki/Workspaces)
-5. Assets
+5. [Assets](https://github.com/asimovo-platform/docs/wiki/Assets)
 
    5.1 [Asset library](https://github.com/asimovo-platform/docs/wiki/Asset-library)
 
