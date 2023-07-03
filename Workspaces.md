@@ -4,6 +4,7 @@
 
 In your workspace you can see and manage the assets that belong to that workspace, open the Window Manager, configure and start new simulations and overview the results of your earlier simulations.
 
+&nbsp;
 
 ### Assets
 On the left bar you can overview the assets that belong to your workspace. By choosing **Robots** you can view and manage your robot assets, by choosing **Environments** you can view and manage your environment assets and by choosing **Components** you can view and manage your component assets.
@@ -15,6 +16,10 @@ On the left bar you can overview the assets that belong to your workspace. By ch
 You can add new assets to your workspace by clicking on the **New Asset** button on the top bar, or by navigating to the page detailing your assets (Robots, Environments and Components on the left bar) and clicking on **Add New Robot/Environment/Component**. 
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/workspaces_robot_assets_view_add_asset.png"  width="800">
+
+&nbsp;
+
+For more information about assets please visit the page [Assets](https://github.com/asimovo-platform/docs/wiki/Assets)
 
 &nbsp;
 
@@ -31,6 +36,7 @@ By selecting a configuration a page opens where you can see more details about t
 
 &nbsp;
 
+&nbsp;
 
 ### Window Manager
 
