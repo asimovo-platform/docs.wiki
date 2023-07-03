@@ -17,7 +17,7 @@ Table of Contents:
 
    5.2 Create new asset
 
-6. Simulations
+6. [Simulations](https://github.com/asimovo-platform/docs/wiki/Simulations)
 
    6.1 Create new simulation
 
