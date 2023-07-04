@@ -1,1 +1,1 @@
-Simulations
+In this tutorial you will learn about the Simulations page of the Asimovo Cloud Platform.
