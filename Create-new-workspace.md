@@ -1,0 +1,1 @@
+In this tutorial you will learn about creating a new workspace.
