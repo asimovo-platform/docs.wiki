@@ -2,15 +2,18 @@
 
 &nbsp;
 # Welcome to the tutorials page of Asimovo! 
-&nbsp;
 
 Here you will find various information helping you to use the Asimovo Cloud Platform.
 
-Getting Started
+&nbsp;
+
+### Getting Started
 1. The Asimovo Cloud Platform
 2. Quickstart guide
 
-How to use the Asimovo Cloud Platform
+&nbsp;
+
+### How to use the Asimovo Cloud Platform
 1. Dashboard
 2. Projects
 
