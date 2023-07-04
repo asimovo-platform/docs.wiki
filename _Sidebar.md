@@ -4,8 +4,6 @@
 1. [The Asimovo Cloud Platform](https://github.com/asimovo-platform/docs/wiki/The-Asimovo-Cloud-Platform)
 2. [Quickstart guide](https://github.com/asimovo-platform/docs/wiki/Quickstart-guide)
 
-&nbsp;
-
 ### How to use the Asimovo Cloud Platform
 1. [Dashboard](https://github.com/asimovo-platform/docs/wiki/Dashboard)
 2. [Projects](https://github.com/asimovo-platform/docs/wiki/Projects)
