@@ -1,3 +1,5 @@
+In this tutorial you will learn about the Workspace page of the Asimovo Cloud platform.
+
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/workspace_page.png"  width="800">
 
 &nbsp;
