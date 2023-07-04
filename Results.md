@@ -1,1 +1,1 @@
-In this tutorial you will learn about managing the results of your simulation.
+In this tutorial you will learn about managing the results of your simulations.
