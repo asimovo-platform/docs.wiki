@@ -42,6 +42,7 @@ Here you will find various information helping you to use the Asimovo Cloud Plat
 
     5.2 [Results](https://github.com/asimovo-platform/docs/wiki/Results)
 
+&nbsp;
 
 ### Extra
 
