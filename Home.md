@@ -15,7 +15,7 @@ Here you will find various information helping you to use the Asimovo Cloud Plat
 
 ### How to use the Asimovo Cloud Platform
 1. [Dashboard](https://github.com/asimovo-platform/docs/wiki/Dashboard)
-2. Teams
+2. Collaboration
 2. [Projects](https://github.com/asimovo-platform/docs/wiki/Projects)
 
     2.1 [Create new project](https://github.com/asimovo-platform/docs/wiki/Create-new-project)
