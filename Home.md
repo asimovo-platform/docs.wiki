@@ -32,7 +32,9 @@ Here you will find various information helping you to use the Asimovo Cloud Plat
 
     4.3 [Create new asset](https://github.com/asimovo-platform/docs/wiki/Create-new-asset)
 
-    4.4 Combining assets
+    4.4 Modify asset
+
+    4.5 Combining assets
 
 5. [Simulations](https://github.com/asimovo-platform/docs/wiki/Simulations)
 
