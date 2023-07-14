@@ -1,8 +1,12 @@
 In this tutorial you will learn about managing the results of your simulations.
 
+You can access the results of your simulations two ways. On the page showing your simulation configuration details you can see the results from the simulations that used this configuration.
+
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/simulation_configuration_details.png"  width="800">
 
 &nbsp;
+
+To see all the results from all your simulations you can navigate to the **Results** page of your workspace.
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/results_page.png"  width="800">
 
