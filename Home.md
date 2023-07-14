@@ -25,9 +25,9 @@ Here you will find various information helping you to use the Asimovo RoboDevOps
 
 4. [Assets](https://github.com/asimovo-platform/docs/wiki/Assets)
 
-    4.1 [Asset management](https://github.com/asimovo-platform/docs/wiki/Asset-management)
+    4.1 [Asset library](https://github.com/asimovo-platform/docs/wiki/Asset-library)
 
-    4.2 [Asset library](https://github.com/asimovo-platform/docs/wiki/Asset-library)
+    4.2 [Asset management](https://github.com/asimovo-platform/docs/wiki/Asset-management)
 
 5. [Simulations](https://github.com/asimovo-platform/docs/wiki/Simulations)
 
