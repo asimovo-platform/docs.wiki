@@ -3,19 +3,18 @@
 &nbsp;
 # Welcome to the tutorials page of Asimovo! 
 
-Here you will find various information helping you to use the Asimovo Cloud Platform.
+Here you will find various information helping you to use the Asimovo RoboDevOps Cloud Platform.
 
 &nbsp;
 
 ### Getting Started
-1. [The Asimovo Cloud Platform](https://github.com/asimovo-platform/docs/wiki/The-Asimovo-Cloud-Platform)
+1. [The Asimovo RoboDevOps Cloud Platform](https://github.com/asimovo-platform/docs/wiki/The-Asimovo-RoboDevOps-Cloud-Platform)
 2. [Quickstart guide](https://github.com/asimovo-platform/docs/wiki/Quickstart-guide)
 
 &nbsp;
 
 ### How to use the Asimovo Cloud Platform
 1. [Dashboard](https://github.com/asimovo-platform/docs/wiki/Dashboard)
-2. Collaboration
 2. [Projects](https://github.com/asimovo-platform/docs/wiki/Projects)
 
     2.1 [Create new project](https://github.com/asimovo-platform/docs/wiki/Create-new-project)
@@ -30,17 +29,13 @@ Here you will find various information helping you to use the Asimovo Cloud Plat
 
     4.2 [Asset library](https://github.com/asimovo-platform/docs/wiki/Asset-library)
 
-    4.3 [Create new asset](https://github.com/asimovo-platform/docs/wiki/Create-new-asset)
-
-    4.4 Modify asset
-
-    4.5 Combining assets
-
 5. [Simulations](https://github.com/asimovo-platform/docs/wiki/Simulations)
 
     5.1 [Create new simulation](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation)
 
     5.2 [Results](https://github.com/asimovo-platform/docs/wiki/Results)
+
+6. Wiki
 
 &nbsp;
 
