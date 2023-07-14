@@ -16,10 +16,11 @@
 
 4. [Assets](https://github.com/asimovo-platform/docs/wiki/Assets)
 
-    4.1 [Asset management](https://github.com/asimovo-platform/docs/wiki/Asset-management)
+    4.1 [Asset library](https://github.com/asimovo-platform/docs/wiki/Asset-library)
+   
+    4.2 [Asset management](https://github.com/asimovo-platform/docs/wiki/Asset-management)
 
-    4.2 [Asset library](https://github.com/asimovo-platform/docs/wiki/Asset-library)
-
+    
 5. [Simulations](https://github.com/asimovo-platform/docs/wiki/Simulations)
 
     5.1 [Create new simulation](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation)
