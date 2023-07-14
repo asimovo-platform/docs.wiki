@@ -31,7 +31,16 @@ For more information about the available software please visit the following pag
 ### Assets
 On the left bar you can overview the assets that belong to your workspace. By choosing **Robots** you can view and manage your robot assets, by choosing **Environments** you can view and manage your environment assets and by choosing **Components** you can view and manage your component assets.
 
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/workspaces_robot_assets_view.png"  width="800">
+
+&nbsp;
+
 You can add new assets to your workspace by clicking on the **New Asset** button on the top bar, or by navigating to the page detailing your assets (Robots, Environments and Components on the left bar) and clicking on **Add New Robot/Environment/Component**.
+
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/workspaces_robot_assets_view_add_asset.png"  width="800">
+
+&nbsp;
+
 
 For more information about assets, please see the tutorial: [Assets](https://github.com/asimovo-platform/docs/wiki/Assets).
 
@@ -39,9 +48,16 @@ For more information about assets, please see the tutorial: [Assets](https://git
 ### Simulations
 You can manage your simulations that belong to your workspace by navigating to the **Simulation Configurations** menu on the left bar. A simulation configuration is the collection of assets, launch files and platform configuration. This is needed to run a simulation environment. On this page you can see an overview of the existing setups, start simulations based on these configurations and create new setups.
 
-If you select a configuration, you can see a page with more information about the setup, such as its creation date, its assets, and the results from the simulations that used this configuration.
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/simulation_configuration_page.png"  width="800">
 
-To start a simulation click on the **Start simulation** button.
+&nbsp;
+
+
+By selecting a configuration, you can see a page with more information about the setup, such as its creation date, its assets, and the results from the simulations that used this configuration.
+
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/simulation_configuration_details.png"  width="800">
+
+&nbsp;
 
 For more information about simulations, please see the tutorial: [Simulations](https://github.com/asimovo-platform/docs/wiki/Simulations)
 
