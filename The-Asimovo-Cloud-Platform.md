@@ -1,1 +1,0 @@
-The Asimovo Cloud Platform.
