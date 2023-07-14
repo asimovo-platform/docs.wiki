@@ -1,5 +1,14 @@
-The Asimovo Asset is a packaging and deployment format for all simulation resources used within the Asimovo Cloud Platform. In short, every simulation resource is handled as an asset. This includes robots, environments, control systems, sensors, and scenarios.
+In this tutorial, you will learn how to use and manage assets in the Asimovo RoboDevOps Cloud Platform.
 
-Any asset you upload to the platform is yours and is private by default. If you want to share your asset with others you can do so by giving access to it to others, or making it available in the public asset library.
+An asset is a folder (or folder structure with files included) that includes a yaml-file to be recognized by our platform. Any types of files can be uploaded as part of an asset, but to function within the simulation environment the assets to be included in a simulation need to be ROS packages.
 
-You can manage your assets in various ways. 
+### Intellectual Property
+
+By using our platform you don’t have to worry about loosing rights to your IP. You own your rights and you have full control over who can access your work. You can make it public or private, or share them with specific users or groups.
+
+### Asset Library
+The following tutorial will make you familiar with the Asset Library of the Asimovo RoboDevOps Cloud Platform: [Asset Library](https://github.com/asimovo-platform/docs/wiki/Asset-library)
+
+### Asset management
+The following tutorial will make you familiar with how to manage your assets: [Asset management](https://github.com/asimovo-platform/docs/wiki/Asset-management)
+
