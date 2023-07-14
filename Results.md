@@ -1,5 +1,8 @@
 In this tutorial you will learn about managing the results of your simulations.
 
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/simulation_configuration_details.png"  width="800">
+
+&nbsp;
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/results_page.png"  width="800">
 
