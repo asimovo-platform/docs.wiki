@@ -1,7 +1,7 @@
 ## [Tutorials](https://github.com/asimovo-platform/docs/wiki)
 
 ### Getting Started
-1. [The Asimovo Cloud Platform](https://github.com/asimovo-platform/docs/wiki/The-Asimovo-Cloud-Platform)
+1. [The Asimovo RoboDevOps Cloud Platform](https://github.com/asimovo-platform/docs/wiki/The-Asimovo-RoboDevOps-Cloud-Platform)
 2. [Quickstart guide](https://github.com/asimovo-platform/docs/wiki/Quickstart-guide)
 
 ### How to use the Asimovo Cloud Platform
@@ -20,10 +20,17 @@
 
     4.2 [Asset library](https://github.com/asimovo-platform/docs/wiki/Asset-library)
 
-    4.3 [Create new asset](https://github.com/asimovo-platform/docs/wiki/Create-new-asset)
-
 5. [Simulations](https://github.com/asimovo-platform/docs/wiki/Simulations)
 
     5.1 [Create new simulation](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation)
 
     5.2 [Results](https://github.com/asimovo-platform/docs/wiki/Results)
+
+6. [Wiki](https://github.com/asimovo-platform/docs/wiki/Wiki)
+
+
+### Extra
+
+1. How to create a URDF file
+2. How to convert a CAD file
+
