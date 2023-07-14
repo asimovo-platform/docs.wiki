@@ -8,6 +8,22 @@ An asset is a folder (or folder structure with files included) that includes a y
 By using our platform you don’t have to worry about loosing rights to your IP. You own your rights and you have full control over who can access your work. You can make it public or private, or share them with specific users or groups.
 
 &nbsp;
+### Assets in your workspace
+On the left bar of your workspace page you can overview the assets that belong to your workspace. By choosing **Robots** you can view and manage your robot assets, by choosing **Environments** you can view and manage your environment assets and by choosing **Components** you can view and manage your component assets.
+
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/workspaces_robot_assets_view.png"  width="800">
+
+&nbsp;
+
+You can add new assets to your workspace by clicking on the **New Asset** button on the top bar, or by navigating to the page detailing your assets (Robots, Environments and Components on the left bar) and clicking on **Add New Robot/Environment/Component**.
+
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/workspaces_robot_assets_view_add_asset.png"  width="800">
+
+&nbsp;
+
+
+
+&nbsp;
 ### Asset Library
 The following tutorial will make you familiar with the Asset Library of the Asimovo RoboDevOps Cloud Platform: [Asset Library](https://github.com/asimovo-platform/docs/wiki/Asset-library)
 
