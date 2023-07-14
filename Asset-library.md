@@ -10,3 +10,8 @@ In the asset library you can see assets that are available to add to your worksp
 You can sort the list of assets by name or added date. You can also filter by licence type, source and complexity. 
 
 Select the assets you want to add by clicking on them. Unselect an asset by clicking on it again. You can select multiple assets and multiple types of assets. Finally click on the **Add selected assets** field at the bottom to add them to your workspace.
+
+&nbsp;
+---
+
+We hope you enjoyed this tutorial and learned useful information about the Asimovo RoboDevOps Cloud Platform. To get started using the platform please go to [https://asimovo.com/getting-started](https://asimovo.com/getting-started/). For more information please visit our website [https://asimovo.com](https://asimovo.com) or contact us by email on [info@asimovo.com](info@asimovo.com).
