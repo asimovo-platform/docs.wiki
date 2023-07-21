@@ -1,6 +1,6 @@
 In this tutorial, you will learn how to run and manage simulations in the Asimovo RoboDevOps Cloud Platform.
 
-Each simulation you start is a separate instance and runs in its own container. With a free tier account you have two hours for every simulation. After two hours your simulation is automatically stopped. The time left is indicated on the top right area of your screen. If you want to finish the simulation earlier, you can click on the **End Simulation** button located on the top left. Make sure you save your modified assets and your results before the simulation stops!
+Each simulation you start is a separate instance and runs in its own container. With a free tier account you have limited simulation credits that can be found in the dashboard of your account. If you want to finish the simulation earlier, you can click on the **End Simulation** button located on the top left. Make sure you save your modified assets and your results before the simulation stops!
 
 &nbsp;
 ### Create new simulation
