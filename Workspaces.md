@@ -19,7 +19,7 @@ This tutorial will guide you through the process of creating a new workspace in 
 
 &nbsp;
 ### Workspace Dashboard
-On this page you can see an overview about your workspace. You are able to view the assets that belong to your workspace as well as the amount data storage and scenario credits that are used in this workspace. You can also see an overview about the simulations currently running in the workspace and have quick access to your simulation results from here. Finally, you can see an overview about the wiki pages that belong to this workspace and have quick access to the File Browser, the Code Editor and Terminal windows from here.
+On this page you can see an overview about your workspace.
 
 &nbsp;
 ### Platform Configuration
@@ -29,7 +29,7 @@ For more information about the available software please visit the following pag
 
 &nbsp;
 ### Assets
-
+An asset is any element that you can use in a simulation. There are three categories of assets: robots, environments and components.
 
 On the left bar you can overview the assets that belong to your workspace. By choosing **Robots** you can view and manage your robot assets, by choosing **Environments** you can view and manage your environment assets and by choosing **Components** you can view and manage your component assets.
 
