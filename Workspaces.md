@@ -2,7 +2,7 @@ In this tutorial you will learn about how to use and manage your workspaces in t
 
 &nbsp;
 
-Workspaces help you organize your work. Their flexible nature allows you to decide how you want to separate your work into smaller parts. For instance, imagine you want to make a self-driving car. You could split your work into two projects called *hardware* and *software*. Then, within each project, you could create different workspaces for different aspects of the work. For example, in the hardware project, you could have a workspace for design and another for mechanics. In the software project, you could have a workspace for HITL simulations and another for SITL simulations.
+The goal of setting up and working with Workspaces is that every user is free to organize their own work in the way they would like to. This enables you to set up the same same structure in Asimovo as you are used to on your local workstation
 
 &nbsp;
 
