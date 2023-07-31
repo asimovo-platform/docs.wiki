@@ -2,7 +2,7 @@ In this tutorial, you will learn about how to use and manage your projects in th
 
 &nbsp;
 
-Your work in the Asimovo platform is organized into workspaces, and your workspaces into projects. You can own multiple projects, and a projects can contain multiple workspaces. To gain more insight into the project-workspace structure, consider the following example. For instance, imagine you want to make a self-driving car. You could split your work into two projects called *hardware* and *software*. Then, within each project, you could create different workspaces for different aspects of the work. For example, in the hardware project, you could have a workspace for design and another for mechanics. In the software project, you could have a workspace for HITL simulations and another for SITL simulations.
+The goal of setting up and working with Projects is that every user is free to structure their own work in the way they would like to. This enables you to set up the same same structure in Asimovo as you are used to on your local workstation.
 
 &nbsp;
 
