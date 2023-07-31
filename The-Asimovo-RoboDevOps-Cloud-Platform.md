@@ -31,18 +31,6 @@ Your simulations in Asimovo run in a containerized setup. Containers offer many 
 - **Facilitate sharing**: By using containers, our platform lets you share the same setup with others, ensuring that everyone collaborating in your project has access to the same setup. You can also download the containers you use to your own computer or upload your own containers to our platform.
 
 &nbsp;
-### Membership and pricing
-
-While using Asimovo and running simulations, you use data storage and consume resources for your simulation. The platform plans to support four different memberships:
-
-- **Freemium**: You can share your work and collaborate with others up to a team of 3. You can access the basic asset libraries including hardware components and simulation environments. You also have the ability to set up projects with initial simulation credits, as well as store projects and their results.
-- **Essential**: This plan contains everything that is included to the Freemium plan. Additionally, you can work in teams up to 10 members, have access to additional ROS distributions and gain 1000 simulation credits.
-- **Core**: This plan contains everything that is included in the Essential plan. Additionally, you can work in teams up to 50 members, have access to new libraries, assets as well as a full scenario planner. With this plan you gain 4000 simulation credits, are able to run multiple simulations in parallel and have dedicated robotics support at your reach.
-- **Enterprise**: This plan contains everything that is included in the Core plan. Additionally, you can customize your package based on your team and business requirements and request tool integrations or custom assets builds. You can collaborate features, integrate deeper into your organization’s existing tools and setup and have a dedicated full-support package tailored to your needs.
-
-**Access at the moment is only for our Beta customers. The support for memberships is coming soon! Stay tuned for more updates.**
-
-&nbsp;
 ### Intellectual Property
 
 By using our platform you don’t have to worry about loosing rights to your IP. You own your rights and you have full control over who can access your work. You can make it public or private, or share them with specific users or groups.
