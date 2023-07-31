@@ -29,6 +29,8 @@ For more information about the available software please visit the following pag
 
 &nbsp;
 ### Assets
+
+
 On the left bar you can overview the assets that belong to your workspace. By choosing **Robots** you can view and manage your robot assets, by choosing **Environments** you can view and manage your environment assets and by choosing **Components** you can view and manage your component assets.
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/workspaces_robot_assets_view.png"  width="800">
