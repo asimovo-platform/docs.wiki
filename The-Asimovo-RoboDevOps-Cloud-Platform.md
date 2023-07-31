@@ -3,6 +3,8 @@ In this tutorial, you will learn about the Asimovo RoboDevOps Cloud Platform and
 &nbsp;
 ### What is the Asimovo RoboDevOps Cloud Platform
 
+Asimovo is a cloud-based RoboDevOps platform for developing and testing robots. Asimovo makes it easy to use simulations to develop high level control systems and test various scenarios.  We have integrated the most commonly used open-source ROS based tools, as well as built a high performing scalable architecture around simulation instances, making it easy for robotics teams to align and iterate.
+
 &nbsp;
 ### The advantages of using the platform
 
