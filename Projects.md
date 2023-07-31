@@ -2,7 +2,7 @@ In this tutorial, you will learn about how to use and manage your projects in th
 
 &nbsp;
 
-The goal of setting up and working with Projects is that every user is free to structure their own work in the way they would like to. This enables you to set up the same same structure in Asimovo as you are used to on your local workstation.
+The goal of setting up and working with Projects is that every user is free to organize their own work in the way they would like to. This enables you to set up the same same structure in Asimovo as you are used to on your local workstation.
 
 &nbsp;
 
