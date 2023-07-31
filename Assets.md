@@ -5,7 +5,7 @@ An asset is a folder (or folder structure with files included) that includes a y
 &nbsp;
 ### Intellectual Property
 
-By using our platform you don’t have to worry about loosing rights to your IP. You own your rights and you have full control over who can access your work. You can make it public or private, or share them with specific users or groups.
+By using our platform you don’t have to worry about loosing rights to your IP. Anything you upload into the Asimovo platform you still own all the IP. You own your rights and you have full control over who can access your work. However if you are happy to share your assets with other users you can add them to the public library. You can make anything you upload public or private, or share them with specific users or groups.
 
 &nbsp;
 ### Assets in your workspace
