@@ -10,6 +10,7 @@ Here you will find various information helping you to use the Asimovo RoboDevOps
 ### Getting Started
 1. [The Asimovo RoboDevOps Cloud Platform](https://github.com/asimovo-platform/docs/wiki/The-Asimovo-RoboDevOps-Cloud-Platform)
 2. [Quickstart guide](https://github.com/asimovo-platform/docs/wiki/Quickstart-guide)
+3. [Glossary](https://github.com/asimovo-platform/docs/wiki/Glossary)
 
 &nbsp;
 
