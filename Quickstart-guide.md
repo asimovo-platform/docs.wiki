@@ -1,4 +1,4 @@
-In this tutorial, you will learn the basics of using the Asimovo RoboDevOps Cloud Platform. You will learn how to add assets to your workspace from the Asset Library, and how to configure and start your first simulation.
+In this tutorial, you will learn the basics of using the Asimovo RoboDevOps Cloud Platform. You will learn how to add assets to your workstation from the Public Asset Library, and how to configure and start your first simulation.
 
 &nbsp;
 ### Getting started
@@ -15,22 +15,22 @@ This will take you to the login page of Asimovo, where you can enter your login 
 
 &nbsp;
 
-After logging in, you arrive at the main page of your workspace:
+After logging in, you arrive at the main page of your workstation:
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/landing_page.png"  width="800">
 
 &nbsp;
 
-On the sidebar you can access the robot, environment and component assets that belong to your workspace. These are currently empty as we have not added any assets to your workspace yet.
+On the sidebar you can access the robot, environment and component assets that belong to your workspace. These are currently empty as we have not added any assets to your workstation yet.
 
 &nbsp;
 
 ### Adding assets
 
-To be able to start a simulation you will need some assets to be downloaded to your workspace. In this tutorial we will use the Asset Library to add assets to your workspace. To add assets from the Asset Library click on the **New Asset** button located on the top menu.
+As the first step to start your simulation you will download some assets to be available at your workstation. In this tutorial we will use the Public Asset Library to add assets to your workstation. To add assets from the Public Asset Library click on the **New Asset** button located on the top menu.
 
 
-A new window opens where you can select robot, environment and component assets to be added to your workspace.
+A new window opens where you can select robot, environment and component assets to be added to your workstation.
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/asset_library.png" width="800">
 
