@@ -1,4 +1,4 @@
-In this tutorial you will learn about how to use and manage your workspaces in the Asimovo RoboDevOps Cloud Platform.
+In this tutorial you will learn about how to use and manage your Workstation in the Asimovo RoboDevOps Cloud Platform.
 
 &nbsp;
 
