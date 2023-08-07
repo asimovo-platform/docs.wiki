@@ -10,8 +10,8 @@ The goal of setting up and working with Projects is that every user is free to o
 
 &nbsp;
 
-### Next tutorial - [Workspaces](https://github.com/asimovo-platform/docs/wiki/Workspaces)
-See our next tutorial about Workspaces. This tutorial will make you familiar with how to use and manage your workspaces in the Asimovo RoboDevOps Cloud Platform.
+### Next tutorial - [Workstation](https://github.com/asimovo-platform/docs/wiki/Workspaces)
+See our next tutorial about your Workstation. This tutorial will make you familiar with how to use your Workstation in the Asimovo RoboDevOps Cloud Platform.
 
 &nbsp;
 ---
