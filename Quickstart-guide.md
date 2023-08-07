@@ -1,4 +1,4 @@
-In this tutorial, you will learn the basics of using the Asimovo RoboDevOps Cloud Platform. You will learn how to add assets to your workstation from the Public Asset Library, and how to configure and start your first simulation.
+In this tutorial, you will learn the basics of using the Asimovo RoboDevOps Cloud Platform. You will learn how to add assets to your Workstation from the Public Asset Library, and how to configure and start your first simulation.
 
 &nbsp;
 ### Getting started
@@ -15,22 +15,22 @@ This will take you to the login page of Asimovo, where you can enter your login 
 
 &nbsp;
 
-After logging in, you arrive at the main page of your workstation:
+After logging in, you arrive at the main page of your Workstation:
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/landing_page.png"  width="800">
 
 &nbsp;
 
-On the sidebar you can access the robot, environment and component assets that belong to your workspace. These are currently empty as we have not added any assets to your workstation yet.
+On the sidebar you can access the robot, environment and component assets that belong to your Workstation. These are currently empty as we have not added any assets to your Workstation yet.
 
 &nbsp;
 
 ### Adding assets
 
-As the first step to start your simulation you will download some assets to be available at your workstation. In this tutorial we will use the Public Asset Library to add assets to your workstation. To add assets from the Public Asset Library click on the **New Asset** button located on the top menu.
+As the first step to start your simulation you will download some assets to be available at your Workstation. In this tutorial we will use the Public Asset Library to add assets to your Workstation. To add assets from the Public Asset Library click on the **New Asset** button located on the top menu.
 
 
-A new window opens where you can select robot, environment and component assets to be added to your workstation.
+A new window opens where you can select robot, environment and component assets to be added to your Workstation.
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/asset_library.png" width="800">
 
@@ -42,14 +42,14 @@ Select the **Simple red rover** from the robot assets, the **Maze** from the env
 
 &nbsp;
 
-After the assets are added you will be able to see them in your workspace by using the menu options on the sidebar showing your robot, environment and components assets.
+After the assets are added you will be able to see them in your Workstation by using the menu options on the sidebar showing your robot, environment and components assets.
 
 
 &nbsp;
 
 ### Configure and start new simulation
 
-Click on **Simulation Configurations** button on the left bar. This opens the page showing the simulation configurations already available in your workspace. Currently, this overview is empty. Click on **Add New Simulation Configuration** on the top right corner of the page and select **Create New Sim Config**. This opens a new window guiding you through the process.
+Click on **Simulation Configurations** button on the left bar. This opens the page showing the simulation configurations already available in your Workstation. Currently, this overview is empty. Click on **Add New Simulation Configuration** on the top right corner of the page and select **Create New Sim Config**. This opens a new window guiding you through the process.
 
 
 
