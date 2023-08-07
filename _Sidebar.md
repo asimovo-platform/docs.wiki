@@ -11,9 +11,7 @@
 
     2.1 [Create new project](https://github.com/asimovo-platform/docs/wiki/Create-new-project)
 
-3. [Workspaces](https://github.com/asimovo-platform/docs/wiki/Workspaces)
-
-    3.1 [Create new workspace](https://github.com/asimovo-platform/docs/wiki/Create-new-workspace)
+3. [Workstation](https://github.com/asimovo-platform/docs/wiki/Workstation)
 
 4. [Assets](https://github.com/asimovo-platform/docs/wiki/Assets)
 
