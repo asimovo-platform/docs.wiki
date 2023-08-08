@@ -31,13 +31,13 @@ You can modify this layout to fit your needs. You can remove panels or add new o
 &nbsp;
 ### Results
 
-You can choose to save the results of your simulation. Once the simulation has ended and your results are saved, you can view them in either the Results tab of your workspace, or in the detailed view of the simulation configuration.
+You can choose to save the results of your simulation. Once the simulation has ended and your results are saved, you can view them in either the Results tab of your Workstation, or in the detailed view of the simulation configuration.
 
 For more information about results, please see the following tutorial: [Results](https://github.com/asimovo-platform/docs/wiki/Results).
 
 &nbsp;
 ### Next tutorial - [Wiki](https://github.com/asimovo-platform/docs/wiki/Wiki)
-This tutorial will make you familiar with how to use and manage wikis as part of a workspace.
+This tutorial will make you familiar with how to use and manage wikis as part of your Workstation.
 
 &nbsp;
 ---
