@@ -40,11 +40,11 @@ By using our platform you don’t have to worry about loosing rights to your IP.
 
 With Asimovo, you can easily share your work with others, from your co-workers to your friends or even with the whole Asimovo community. Through the sharing of your work you can gain the benefit of having many users provide you feedback on your projects.
 
-In this platform we provide two modes of sharing: organizational and personal. In the organizational sharing you utilize teams to share your work with colleagues. In case of personal sharing, you can share your assets and workspaces with the people of your choosing.
+In this platform we provide two modes of sharing: organizational and personal. In the organizational sharing you utilize teams to share your work with colleagues. In case of personal sharing, you can share your assets with the people of your choosing.
 
 **Organizational sharing**
 
-This type of sharing is realized by being part of Teams. In one team people can have access to shared projects and workspaces and can view and give feedback on each other’s work.
+This type of sharing is realized by being part of Teams. In one team people can have access to shared projects and can view and give feedback on each other’s work.
 
 
 **Personal sharing**
