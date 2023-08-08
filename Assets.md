@@ -8,14 +8,14 @@ An asset is a folder (or folder structure with files included) that includes a y
 By using our platform you don’t have to worry about loosing rights to your IP. Anything you upload into the Asimovo platform you still own all the IP. You own your rights and you have full control over who can access your work. However if you are happy to share your assets with other users you can add them to the public library. You can make anything you upload public or private, or share them with specific users or groups.
 
 &nbsp;
-### Assets in your workspace
-On the left bar of your workspace page you can overview the assets that belong to your workspace. By choosing **Robots** you can view and manage your robot assets, by choosing **Environments** you can view and manage your environment assets and by choosing **Components** you can view and manage your component assets.
+### Assets in your Workstation
+On the left bar of your Workstation you can overview the assets that belong to your Workstation. By choosing **Robots** you can view and manage your robot assets, by choosing **Environments** you can view and manage your environment assets and by choosing **Components** you can view and manage your component assets.
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/workspaces_robot_assets_view.png"  width="800">
 
 &nbsp;
 
-You can add new assets to your workspace by clicking on the **New Asset** button on the top bar, or by navigating to the page detailing your assets (Robots, Environments and Components on the left bar) and clicking on **Add New Robot/Environment/Component**.
+You can add new assets to your Workstation by clicking on the **New Asset** button on the top bar, or by navigating to the page detailing your assets (Robots, Environments and Components on the left bar) and clicking on **Add New Robot/Environment/Component**.
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/workspaces_robot_assets_view_add_asset.png"  width="800">
 
