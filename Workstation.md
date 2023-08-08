@@ -6,12 +6,6 @@ After logging, the following page greets you. This is the home page of your Work
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/workspace_page.png"  width="800">
 
 &nbsp;
-### Platform Configuration
-On this page, you can overview the configuration with which you can run your simulations. You can see which Gazebo and ROS versions are available as well as additional software elements, such as Jupyter Labs or Foxglove.
-
-For more information about the available software please visit the following page: [Platform Configuration](https://github.com/asimovo-platform/docs/wiki/Platform-Configuration)
-
-&nbsp;
 ### Assets
 An asset is any element that you can use in a simulation. There are three categories of assets: robots, environments and components.
 
