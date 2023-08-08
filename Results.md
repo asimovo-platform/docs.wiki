@@ -6,7 +6,7 @@ You can access the results of your simulations two ways. On the page showing you
 
 &nbsp;
 
-To see all the results from all your simulations you can navigate to the **Results** page of your workspace.
+To see all the results from all your simulations you can navigate to the **Results** page of your Workstation.
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/results_page.png"  width="800">
 
