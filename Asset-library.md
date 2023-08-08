@@ -1,4 +1,4 @@
-The asset library is a repository for all assets which can be used to move assets between different workspaces or users. You have access to your own private asset library and a public asset library.
+The asset library is a repository for all assets which can be used to move assets between different users. You have access to your own private asset library and a public asset library.
 
 In the asset library you can see assets that are available to add to your workspace and use for your own simulations. There are three categories of assets available here:
 * **Robots**: any kind of robots, including land, aerial and aquatic ones.
