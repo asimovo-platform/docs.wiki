@@ -3,7 +3,7 @@ In this tutorial, you will learn the basics of using the Asimovo RoboDevOps Clou
 &nbsp;
 ### Getting started
 
-You can get started by navigating to the page [asimovo.com](asimovo.com). Once there, click on the **Login** field at the top bar.
+You can get started by navigating to the page [asimovo.com](https://asimovo.com/). Once there, click on the **Login** field at the top bar.
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/main_page.png"  width="800">
 
