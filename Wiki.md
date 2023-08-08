@@ -1,8 +1,8 @@
-In this tutorial, you will learn how to use and manage wikis as part of a workspace.
+In this tutorial, you will learn how to use and manage wikis as part of your Workstation.
 
 &nbsp;
 
-To every workspace you can create wiki pages with which you can document your work to both you and others.
+To your Workstation you can create wiki pages with which you can document your work to both you and others.
 
 &nbsp;
 
