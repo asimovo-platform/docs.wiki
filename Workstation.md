@@ -2,24 +2,8 @@ In this tutorial you will learn about how to use and manage your Workstation in 
 
 &nbsp;
 
-The goal of setting up and working with Workspaces is that every user is free to organize their own work in the way they would like to. This enables you to set up the same same structure in Asimovo as you are used to on your local workstation
-
-&nbsp;
-
-After logging, the following page greets you. This is the home page of your workspace.
+After logging, the following page greets you. This is the home page of your Workstation.
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/workspace_page.png"  width="800">
-
-&nbsp;
-
-In one workspace you have access to the Workspace Dashboard, the Platform configuration and you can view the robot, environment and component assets belonging to that workspace. You can also configure and start new simulations and overview the results of your earlier simulation runs. You are able to add robot, environment and component assets from the asset library to your workspace, and you will also be able to add wikis in which you can describe the contents of your workspace.
-
-&nbsp;
-### Create new workspace
-This tutorial will guide you through the process of creating a new workspace in a project [Create new workspace](https://github.com/asimovo-platform/docs/wiki/Create-new-workspace)
-
-&nbsp;
-### Workspace Dashboard
-On this page you can see an overview about your workspace.
 
 &nbsp;
 ### Platform Configuration
@@ -31,13 +15,13 @@ For more information about the available software please visit the following pag
 ### Assets
 An asset is any element that you can use in a simulation. There are three categories of assets: robots, environments and components.
 
-On the left bar you can overview the assets that belong to your workspace. By choosing **Robots** you can view and manage your robot assets, by choosing **Environments** you can view and manage your environment assets and by choosing **Components** you can view and manage your component assets.
+On the left bar you can overview the assets that belong to your Workstation. By choosing **Robots** you can view and manage your robot assets, by choosing **Environments** you can view and manage your environment assets and by choosing **Components** you can view and manage your component assets.
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/workspaces_robot_assets_view.png"  width="800">
 
 &nbsp;
 
-You can add new assets to your workspace by clicking on the **New Asset** button on the top bar, or by navigating to the page detailing your assets (Robots, Environments and Components on the left bar) and clicking on **Add New Robot/Environment/Component**.
+You can add new assets to your Workstation by clicking on the **New Asset** button on the top bar, or by navigating to the page detailing your assets (Robots, Environments and Components on the left bar) and clicking on **Add New Robot/Environment/Component**.
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/workspaces_robot_assets_view_add_asset.png"  width="800">
 
@@ -48,7 +32,7 @@ For more information about assets, please see the tutorial: [Assets](https://git
 
 &nbsp;
 ### Simulations
-You can manage your simulations that belong to your workspace by navigating to the **Simulation Configurations** menu on the left bar. A simulation configuration is the collection of assets, launch files and platform configuration. This is needed to run a simulation environment. On this page you can see an overview of the existing setups, start simulations based on these configurations and create new setups.
+You can manage your simulations that belong to your Workstation by navigating to the **Simulation Configurations** menu on the left bar. A simulation configuration is the collection of assets, launch files and platform configuration. This is needed to run a simulation environment. On this page you can see an overview of the existing setups, start simulations based on these configurations and create new setups.
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/simulation_configuration_page.png"  width="800">
 
