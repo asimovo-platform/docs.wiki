@@ -18,7 +18,7 @@ When you’ve finished with the modifications, click on **Save & Start simulatio
 
 While the simulation starts up you can follow the steps it takes on the screen. 
 
-When started up you will see the layout with a terminal, Foxglove, and Gazebo where you can start a simulation.
+When started up you will see the initial layout with a terminal, Foxglove, and Gazebo where you can start a simulation.
 
 &nbsp;
 ---
