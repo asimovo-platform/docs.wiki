@@ -7,9 +7,11 @@ On the first page you can set the simulation name. You can choose the Platform c
 ![Create Simulation Configuration](https://github.com/asimovo-platform/docs/blob/main/images/simulation_conf_creation)
 
 On the next page you can select the assets of your Workstation you would like to add to your simulation. You can filter them by type and have the option to only show the assets compatible to the configuration you have selected. Choose what you would like to add from the list, then click on **Generate Launchfile**. 
+
 ![](https://github.com/asimovo-platform/docs/blob/main/images/select_assets_sim_config.png)
 
-On the next page you can see the generated launchfile and modify it if needed. You can also add other assets from your Workstation and also regenerate the launchfile to its original state by clicking on the **Generate Launchfile** on the top left area.![](https://github.com/asimovo-platform/docs/blob/main/images/launchfile_generated.png)
+On the next page you can see the generated launchfile and modify it if needed. You can also add other assets from your Workstation and also regenerate the launchfile to its original state by clicking on the **Generate Launchfile** on the top left area.
+![](https://github.com/asimovo-platform/docs/blob/main/images/launchfile_generated.png)
 
 When you’ve finished with the modifications, click on **Save & Start simulation**. 
 
