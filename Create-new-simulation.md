@@ -11,6 +11,7 @@ On the next page you can select the assets of your Workstation you would like to
 ![](https://github.com/asimovo-platform/docs/blob/main/images/select_assets_sim_config.png)
 
 On the next page you can see the generated launchfile and modify it if needed. You can also add other assets from your Workstation and also regenerate the launchfile to its original state by clicking on the **Generate Launchfile** on the top left area.
+
 ![](https://github.com/asimovo-platform/docs/blob/main/images/launchfile_generated.png)
 
 When you’ve finished with the modifications, click on **Save & Start simulation**. 
