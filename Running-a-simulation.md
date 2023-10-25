@@ -1,0 +1,1 @@
+Once you have started a new simulation configuration [Create new simulation configuration](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation-configuration) your environment will prepare and you will be able to start a new simulation.
