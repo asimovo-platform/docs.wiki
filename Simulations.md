@@ -4,7 +4,7 @@ Each simulation you start is a separate instance and runs in its own container. 
 
 &nbsp;
 ### Create new simulation
-This tutorial will guide you on how to create and set up a new simulation: [Create new simulation](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation).
+This tutorial will guide you on how to create and set up a new simulation configuration: [Create new simulation configuration](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation-configuration).
 
 &nbsp;
 ### Simulation page
@@ -15,9 +15,7 @@ Once on the running simulation page, you have access to the following:
 - Terminal
 - File browser
 - Code editor
-- Any other add-ons with a screen you have added to the simulation configuration
-    - Foxglove
-    - Jupyter Labs
+- Foxglove
 
 In the image below you can see an example of a layout for a rover simulation with Foxglove as an add-on.
 
