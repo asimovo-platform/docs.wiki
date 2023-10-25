@@ -22,7 +22,7 @@
     
 5. [Simulations](https://github.com/asimovo-platform/docs/wiki/Simulations)
 
-    5.1 [Create new simulation](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation)
+    5.1 [Create new simulation configuration](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation-configuration)
 
     5.2 [Results](https://github.com/asimovo-platform/docs/wiki/Results)
 
