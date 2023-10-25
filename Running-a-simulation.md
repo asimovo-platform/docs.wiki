@@ -1,44 +1,68 @@
-The first step of this tutoril is to create a new simulation configuration [Create new simulation configuration](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation-configuration). 
+The first step of this tutorial is to create a new simulation configuration [Create new simulation configuration](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation-configuration). 
 
-In this simulation configuration we are choosing the next configuration:
+**Step 1: Create a New Simulation Configuration**
+1. Navigate to Simulation Configurations (you can find on the left panel).
 
-1. Name: "First simulation in Asimovo"
+2. Click on [Create new simulation configuration](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation-configuration).
 
-2. Platform configuration: ROS 2 Humble | Gazebo Fortress
+3. In the simulation configuration, set the following parameters:
 
-Then click on **Continue**
+ *Name: "First simulation in Asimovo"
 
-3. Assets:
+ *Platform configuration: ROS 2 Humble | Gazebo Fortress
+
+4. Click on Continue.
+
+
+**Step 2:  Select Assets.**
+
+In this step, select the assets for your simulation configuration:
+
  * Robots: Simple red rover
  * Environments: Maze
  * Components: 
    * Navigation stack for the simple red rover
    * Convert Foxglove goal pose messages
 
-Then you have to click on **Generate launch file** where you can visualize the Launchfile created by Asimovo to start the simulation.
+Click on **Generate launch file** to create the launch file for your simulation.
 
-The next step is to click on Save & Start simulation where a new screen will appear in front of you saying: Loading simulation workstation.
+**Step 3:  Start the Simulation**
 
-Please wait until is finished and your simulation workstation will be ready.
+1. Click on **Save & Start Simulation **
+2. Wait for the simulation workstation to load.
+3. Once the workstation is ready, you'll see the following layout:
 
-After the workstation has loaded the layout will appear:
+* A terminal window at the bottom
 
-It starts with the a terminal window below, Foxglove on the left and Gazebo web on the right.
+* Foxglove on the left
 
-For starting the simulation:
+* Gazebo web on the right
 
-Please execute the next command on the terminal:
-   $./run.sh
+**Step 4: Launch the Simulation**
+In the terminal, execute the following command:
+`./run.sh`
 
-This will build the environment and start the Ignition server with the maze environment, it will also launch the red robot inside of the maze and will init the Navigation stack and Foxglove bridge nodes.
+This command will:
 
-Then you can configure Foxglove to start visualizing the simulation data:
-1. Add a new 3D panel and press the Settings icon, on the left it will appear a configuration panel. 
-On the Frame option select Display frame:  map
-On the Topics option: 
--Select the map option and press the eye
--go to the bottom and in robot_description press the eye on the right to the name
+*Build the environment
+*Start the Ignition server with the maze environment
+*Launch the red robot inside the maze
+*Initialize the Navigation stack and Foxglove bridge nodes
 
+**Step 5: Configure Foxglove for Visualization**
+
+1. In Foxglove, add a new 3D panel.
+
+2. Click the Settings icon, and a configuration panel will appear on the left.
+
+3. Under the Frame option, select "Display frame: map".
+
+4. Under the Topics option:
+
+ *Select the "map" option and enable it by clicking the eye icon.
+ *Scroll to the bottom and enable the "robot_description" option by clicking the eye icon on the right.
+
+That's it! You've successfully configured and started your simulation in Asimovo. Enjoy visualizing the simulation data in Foxglove.
 
 
 
