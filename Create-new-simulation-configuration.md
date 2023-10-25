@@ -1,4 +1,4 @@
-In this tutorial you will learn about creating a new simulation in your Workstation.
+In this tutorial you will learn about creating a new simulation configuration in your Workstation.
 
 Once on your Workstation page, click on **Simulation Configurations** button on the left bar. This opens the page showing the simulation configurations already available in your Workstation. Click on **Create Simulation Configuration** on the top right corner of the page. This opens a new window guiding you through the process.
 
