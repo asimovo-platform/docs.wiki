@@ -30,7 +30,7 @@ Here you will find various information helping you to use the Asimovo RoboDevOps
 
 5. [Simulations](https://github.com/asimovo-platform/docs/wiki/Simulations)
 
-    5.1 [Create new simulation configuration](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation-configurationn)
+    5.1 [Create new simulation configuration](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation-configuration)
 
     5.2 [Results](https://github.com/asimovo-platform/docs/wiki/Results)
 
