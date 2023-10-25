@@ -23,17 +23,22 @@ Please wait until is finished and your simulation workstation will be ready.
 
 After the workstation has loaded the layout will appear:
 
-It starts with the a terminal window below, Foxglove and Gazebo web.
+It starts with the a terminal window below, Foxglove on the left and Gazebo web on the right.
 
 For starting the simulation:
 
 Please execute the next command on the terminal:
    $./run.sh
 
-This will build the environment and start the Ignition server with the maze environment it  will also launch the red robot inside of the maze and will init the Navigation stack and Foxglove bridge nodes.
+This will build the environment and start the Ignition server with the maze environment, it will also launch the red robot inside of the maze and will init the Navigation stack and Foxglove bridge nodes.
 
 Then you can configure Foxglove to start visualizing the simulation data:
-1. Add a new 3D panel and press the Settings icon, on the left it will appear a configuration panel.
+1. Add a new 3D panel and press the Settings icon, on the left it will appear a configuration panel. 
+On the Frame option select Display frame:  map
+On the Topics option: 
+-Select the map option and press the eye
+-go to the bottom and in robot_description press the eye on the right to the name
+
 
 
 
