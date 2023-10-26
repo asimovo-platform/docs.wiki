@@ -20,7 +20,7 @@ While the simulation starts up you can follow the steps it takes on the screen.
 
 When started up you will see the initial layout with a terminal, Foxglove, and Gazebo where you can start a simulation.
 
-### Next tutorial - [Running a simulation(https://github.com/asimovo-platform/docs/wiki/Running-a-simulation)
+### Next tutorial - [Running a simulation](https://github.com/asimovo-platform/docs/wiki/Running-a-simulation)
 See our next tutorial about how to run a simulation. This tutorial will make you familiar with how to run a simulation with our default assets in the Asimovo RoboDevOps Cloud Platform.
 
 &nbsp;
