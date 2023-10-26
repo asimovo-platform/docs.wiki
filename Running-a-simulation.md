@@ -53,27 +53,35 @@ This command will:
 
 1. In  Foxglove, add a new 3D panel.
 
-2. Click the cog icon on the top right corner of the panel, the panel settings tab will appear on the left:
+2. Click the cog icon (settings) in the top right corner of the panel. The panel settings tab will appear on the left.
 
 3. Under the Frame option, select "Display frame: map".
 
 4. Under the Topics option:
 
-   * Navigate to the map topic and enable the visualization of the map by clicking the eye icon.
+   * Navigate to the "map" topic and enable the visualization of the map by clicking the eye icon.
 
-   * Scroll to the bottom and enable the "robot_description" option by clicking the eye icon on the right. This will allow to visualizer the URDF model of the red rover.
+   * Scroll to the bottom and enable the "robot_description" option by clicking the eye icon on the right to to visualize the URDF model of the red rover.
 
 5. Under the Publish option, change the topic to "/goal_pose_foxglove"
 
 **Step 5: Open Gazebo viewer**
-Right now for Gazebo web viewer to work properly on the Asimovo platform it is necessary to close the initial layout tab gz-web and open it again. After you close the gz-web tab you can open it by pressing Tools on the top panel and selecting Gazebo.
+To ensure the Gazebo web viewer works correctly on the Asimovo platform, follow these steps:
 
-**Step 6: Control your red rover**
+    1. Close the "gz-web" tab.
+
+    2. Reopen it by clicking "Tools" on the top panel and selecting Gazebo.
+
+**Step 6: Control your Red Rover**
+1. In Foxglove, select the arrow on the right, then drag and select the "Publish pose" option, as shown in the picture. 
+2. Use the arrow to specify the direction and position where you want to move the robot.
+3. Try to complete escape from the maze!
+
+**Step 7: Finish simulation **
+1. On the top bar, select End simulation.
+2. Choose whether you want to save the results or simply end the simulation.
 
 
-
-
-This feature is until development and will be fixed soon! 
 
 
 
