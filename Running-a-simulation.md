@@ -7,9 +7,9 @@ The first step of this tutorial is to create a new simulation configuration. We 
 
 3. In the simulation configuration, set the following parameters:
 
- * Name: "First simulation in Asimovo"
+  * Name: "First simulation in Asimovo"
 
- * Platform configuration: ROS 2 Humble | Gazebo Fortress
+  * Platform configuration: ROS 2 Humble | Gazebo Fortress
 
 4. Click on Continue.
 
