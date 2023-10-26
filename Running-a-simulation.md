@@ -40,6 +40,7 @@ Click on **Generate launch file** to create the launch file for your simulation.
 
 **Step 4: Launch the Simulation**
 In the terminal, execute the following command:
+
 `./run.sh`
 
 This command will:
