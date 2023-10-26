@@ -7,9 +7,9 @@ The first step of this tutorial is to create a new simulation configuration. We 
 
 3. In the simulation configuration, set the following parameters:
 
- *Name: "First simulation in Asimovo"
+ * Name: "First simulation in Asimovo"
 
- *Platform configuration: ROS 2 Humble | Gazebo Fortress
+ * Platform configuration: ROS 2 Humble | Gazebo Fortress
 
 4. Click on Continue.
 
@@ -59,8 +59,8 @@ This command will:
 
 4. Under the Topics option:
 
- *Select the "map" option and enable it by clicking the eye icon.
- *Scroll to the bottom and enable the "robot_description" option by clicking the eye icon on the right.
+ * Select the "map" option and enable it by clicking the eye icon.
+ * Scroll to the bottom and enable the "robot_description" option by clicking the eye icon on the right.
 
 That's it! You've successfully configured and started your simulation in Asimovo. Enjoy visualizing the simulation data in Foxglove.
 
