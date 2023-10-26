@@ -13,6 +13,8 @@ The first step of this tutorial is to create a new simulation configuration [Cre
 
 4. Click on Continue.
 
+<img src="https://github.com/asimovo-platform/docs/blob/main/simulation_images/name_simconfig.png"  width="830">
+
 
 **Step 2:  Select Assets.**
 
@@ -25,6 +27,9 @@ In this step, select the assets for your simulation configuration:
    * Convert Foxglove goal pose messages
 
 Click on **Generate launch file** to create the launch file for your simulation.
+
+
+<img src="https://github.com/asimovo-platform/docs/blob/main/simulation_images/assets_selected.png"  width="830">
 
 **Step 3:  Start the Simulation**
 
@@ -49,6 +54,8 @@ This command will:
  * Start the Ignition server with the maze environment
  * Launch the red robot inside the maze
  * Initialize the Navigation stack and Foxglove bridge nodes
+
+<img src="https://github.com/asimovo-platform/docs/blob/main/simulation_images/layout.png"  width="830">
 
 **Step 5: Configure Foxglove for Visualization**
 
@@ -77,12 +84,16 @@ To ensure the Gazebo web viewer works correctly on the Asimovo platform, follow 
 1. In Foxglove, select the arrow on the right, then drag and select the "Publish pose" option, as shown in the picture. 
 2. Use the arrow to specify the direction and position where you want to move the robot.
 3. Try to complete escape from the maze!
+<img src="https://github.com/asimovo-platform/docs/blob/main/simulation_images/publishposeresized.png"  width="830">
+
+<img src="https://github.com/asimovo-platform/docs/blob/main/simulation_images/send_pose.png"  width="830">
+
 
 **Step 8: Finish simulation**
 1. On the top bar, select End simulation.
 2. Choose whether you want to save the results or simply end the simulation.
 
-
+<img src="https://github.com/asimovo-platform/docs/blob/main/simulation_images/saveresults.png"  width="830">
 
 
 
