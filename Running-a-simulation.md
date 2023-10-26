@@ -66,19 +66,19 @@ This command will:
 
 5. Under the Publish option, change the topic to "/goal_pose_foxglove"
 
-**Step 5: Open Gazebo viewer**
+**Step 6: Open Gazebo viewer**
 To ensure the Gazebo web viewer works correctly on the Asimovo platform, follow these steps:
 
    1. Close the "gz-web" tab.
 
    2. Reopen it by clicking "Tools" on the top panel and selecting Gazebo.
 
-**Step 6: Control your Red Rover**
+**Step 7: Control your Red Rover**
 1. In Foxglove, select the arrow on the right, then drag and select the "Publish pose" option, as shown in the picture. 
 2. Use the arrow to specify the direction and position where you want to move the robot.
 3. Try to complete escape from the maze!
 
-**Step 7: Finish simulation **
+**Step 8: Finish simulation**
 1. On the top bar, select End simulation.
 2. Choose whether you want to save the results or simply end the simulation.
 
