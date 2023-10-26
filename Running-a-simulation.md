@@ -78,7 +78,7 @@ To ensure the Gazebo web viewer works correctly on the Asimovo platform, follow 
 2. Use the arrow to specify the direction and position where you want to move the robot.
 3. Try to complete escape from the maze!
 
-**Step 7: Finish simulation **
+**Step 7: Finish simulation ***
 1. On the top bar, select End simulation.
 2. Choose whether you want to save the results or simply end the simulation.
 
