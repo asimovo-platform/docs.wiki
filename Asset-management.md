@@ -2,7 +2,7 @@ This tutorial will tutorial you familiar with how to manage your assets.
 
 &nbsp;
 ### Upload new asset
-You can upload a new asset to by navigating to the asset page in your Workstation (as described in the [Workstation](https://github.com/asimovo-platform/docs/wiki/Workstation) tutorial you have Robots, Environments and Components) and clicking on Add New Asset then choosing the Upload your own Asset option. 
+You can upload a new asset to the Asimovo platform by navigating to the asset page in your Workstation (as described in the [Workstation](https://github.com/asimovo-platform/docs/wiki/Workstation) tutorial you have Robots, Environments and Components) and clicking on Add New Asset then choosing the Upload your own Asset option. 
 
 
 This opens a window that will guide you through the process of uploading your asset.
