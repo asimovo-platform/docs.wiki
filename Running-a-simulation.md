@@ -1,6 +1,6 @@
 The first step of this tutorial is to create a new simulation configuration [Create new simulation configuration](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation-configuration). 
 
-**Step 1: Create a New Simulation Configuration**
+###Step 1: Create a New Simulation Configuration
 1. Navigate to Simulation Configurations (you can find on the left panel).
 
 2. Click on [Create new simulation configuration](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation-configuration).
@@ -16,7 +16,7 @@ The first step of this tutorial is to create a new simulation configuration [Cre
 <img src="https://github.com/asimovo-platform/docs/blob/main/simulation_images/name_simconfig.png"  width="830">
 
 
-**Step 2:  Select Assets.**
+###Step 2:  Select Assets.
 
 In this step, select the assets for your simulation configuration:
 
@@ -31,7 +31,7 @@ Click on **Generate launch file** to create the launch file for your simulation.
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/simulation_images/assets_selected.png"  width="830">
 
-**Step 3:  Start the Simulation**
+###Step 3:  Start the Simulation
 
 1. Click on **Save & Start Simulation**
 2. Wait for the simulation workstation to load.
@@ -43,7 +43,7 @@ Click on **Generate launch file** to create the launch file for your simulation.
 
    * Gazebo web on the right
 
-**Step 4: Launch the Simulation**
+###Step 4: Launch the Simulation
 In the terminal, execute the following command:
 
 `./run.sh`
@@ -57,7 +57,7 @@ This command will:
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/simulation_images/layout.png"  width="830">
 
-**Step 5: Configure Foxglove for Visualization**
+###Step 5: Configure Foxglove for Visualization
 
 1. In  Foxglove, add a new 3D panel.
 
@@ -73,14 +73,14 @@ This command will:
 
 5. Under the Publish option, change the topic to "/goal_pose_foxglove"
 
-**Step 6: Open Gazebo viewer**
+###Step 6: Open Gazebo viewer
 To ensure the Gazebo web viewer works correctly on the Asimovo platform, follow these steps:
 
    1. Close the "gz-web" tab.
 
    2. Reopen it by clicking "Tools" on the top panel and selecting Gazebo.
 
-**Step 7: Control your Red Rover**
+###Step 7: Control your Red Rover
 1. In Foxglove, select the arrow on the right, then drag and select the "Publish pose" option, as shown in the picture. 
 2. Use the arrow to specify the direction and position where you want to move the robot.
 3. Try to complete escape from the maze!
@@ -89,7 +89,7 @@ To ensure the Gazebo web viewer works correctly on the Asimovo platform, follow 
 <img src="https://github.com/asimovo-platform/docs/blob/main/simulation_images/send_pose.png"  width="830">
 
 
-**Step 8: Finish simulation**
+###Step 8: Finish simulation
 1. On the top bar, select End simulation.
 2. Choose whether you want to save the results or simply end the simulation.
 
