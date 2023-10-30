@@ -8,9 +8,9 @@ The first step of this tutorial is to create a new simulation configuration [Cre
 
 3. In the simulation configuration, set the following parameters:
 
-   * Name: "First simulation in Asimovo"
+  * Name: "First simulation in Asimovo"
 
-   * Platform configuration: ROS 2 Humble | Gazebo Fortress
+  * Platform configuration: ROS 2 Humble | Gazebo Fortress
 
 4. Click on Continue.
 
@@ -40,9 +40,7 @@ Click on **Generate launch file** to create the launch file for your simulation.
 2. Wait for the simulation workstation to load.
 3. Once the workstation is ready, you'll see the following layout:
  * A terminal window at the bottom
-
  * Foxglove on the left
-
  * Gazebo web on the right
 
 &nbsp;
@@ -53,10 +51,10 @@ In the terminal, execute the following command:
 
 This command will:
 
- * Build the environment
- * Start the Ignition server with the maze environment
- * Launch the red robot inside the maze
- * Initialize the Navigation stack and Foxglove bridge nodes
+  * Build the environment
+  * Start the Ignition server with the maze environment
+  * Launch the red robot inside the maze
+  * Initialize the Navigation stack and Foxglove bridge nodes
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/simulation_images/layout.png"  width="830">
 
