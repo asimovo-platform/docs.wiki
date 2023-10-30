@@ -69,9 +69,9 @@ This command will:
 
 4. Under the Topics option:
 
-   * Navigate to the "map" topic and enable the visualization of the map by clicking the eye icon.
+  * Navigate to the "map" topic and enable the visualization of the map by clicking the eye icon.
 
-   * Scroll to the bottom and enable the "robot_description" option by clicking the eye icon on the right to to visualize the URDF model of the red rover.
+  * Scroll to the bottom and enable the "robot_description" option by clicking the eye icon on the right to to visualize the URDF model of the red rover.
 
 5. Under the Publish option, change the topic to "/goal_pose_foxglove"
 
