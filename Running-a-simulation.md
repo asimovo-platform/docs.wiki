@@ -39,14 +39,14 @@ Click on **Generate launch file** to create the launch file for your simulation.
 1. Click on **Save & Start Simulation**
 2. Wait for the simulation workstation to load.
 3. Once the workstation is ready, you'll see the following layout:
+ * A terminal window at the bottom
 
-   * A terminal window at the bottom
+ * Foxglove on the left
 
-   * Foxglove on the left
+ * Gazebo web on the right
 
-   * Gazebo web on the right
-
-###Step 4: Launch the Simulation
+&nbsp;
+### Step 4: Launch the Simulation
 In the terminal, execute the following command:
 
 `./run.sh`
