@@ -8,13 +8,12 @@ You can upload a new asset to the Asimovo platform by navigating to the asset pa
 This opens a window that will guide you through the process of uploading your asset.
 
 
-When uploading your asset you have to define a few details. You have to set the asset type, the asset name and upload the files you want to be part of your asset. Optionally, you can set the version of your asset and indicate which ROS and Gazebo software versions it is compatible with. Furthermore, you can add tags, give a short description about it and add images that are to be shown in your library for the asset.
+When uploading your asset you have to define a few details. You have to set the asset type, the asset name and upload the folder or files you want to be part of your asset. Optionally, you can set the version of your asset and indicate which ROS and Gazebo software versions it is compatible with. Furthermore, you can add tags, give a short description about it and add images that are to be shown in your library for the asset.
 
 &nbsp;
-### Save asset to the Asset library
+### Save asset to the Asset library (This feature is not available yet)
 
 The assets that you upload are only available in your Workstation by default. However, you have the option to make them available in the Asset Library as well. To do so, click on the details menu of an asset and select Save to Library.
-
 
 
 After clicking on Save to Library a window opens where you can select to which asset type you want to upload your asset and set the asset version. Optionally, you can add a description about your asset as well.
@@ -42,7 +41,7 @@ In order to do this, first, make sure to have both assets available in your Work
 After finishing with the modifications don't forget to save your modified asset.
 
 &nbsp;
-### Share assets
+### Share assets (This feature is not available yet)
 
 The Asimovo RoboDevOps Cloud Platform allows you to share your assets with specific people, with designated groups of people (e.g. with your company), or be made publicly available.
 
