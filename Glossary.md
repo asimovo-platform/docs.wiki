@@ -28,7 +28,7 @@ A simulation configuration is the collection of assets, launch files and platfor
 
 **Simulation Results**
 
-When a simulation environment you created finishes execution, everything your main process sent to its standard output (printed to the terminal) is going to be saved for your review.
+While running a simulation you can save a wide range of data types, including rosbag sensor data, images, videos, text files, logs, and more. This allows you to easily preserve all the valuable information for future reference and use.
 
 **Workload**
 
