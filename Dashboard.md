@@ -6,7 +6,6 @@ On the Dashboard page you are able to see an overview about your workstation ass
 
 &nbsp;
 ![Dashboard](https://github.com/asimovo-platform/docs/blob/main/images/Dashboard.png)
-**This functionality is coming soon! Stay tuned for more updates.**
 
 &nbsp;
 
