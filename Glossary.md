@@ -28,7 +28,7 @@ A simulation configuration is the collection of assets, launch files and platfor
 
 **Simulation Results**
 
-While running a simulation you can save a wide range of data types, including rosbag sensor data, images, videos, text files, logs, and more. This allows you to easily preserve all the valuable information for future reference and use.
+While running a simulation you can save a wide range of data types, including rosbag sensor data, images, videos, text files, logs, and more. This allows you to easily preserve all the valuable information for future use.
 
 **Workload**
 
