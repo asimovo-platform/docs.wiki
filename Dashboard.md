@@ -2,10 +2,10 @@ In this tutorial, you will learn about the Dashboard page of the Asimovo RoboDev
 
 &nbsp;
 
-On the Dashboard page you will be able to see an overview about your teams, projects, your resources as well as the simulation credits that are available for you.
+On the Dashboard page you are able to see an overview about your workstation assets, simulation configurations as well as the storage and simulation credits that are available for you.
 
 &nbsp;
-
+![Dashboard](https://github.com/asimovo-platform/docs/blob/main/images/Dashboard.png)
 **This functionality is coming soon! Stay tuned for more updates.**
 
 &nbsp;
