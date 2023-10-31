@@ -8,8 +8,8 @@ On the Dashboard page you are able to see an overview about your workstation ass
 ![Asimovo Dashboard](https://github.com/asimovo-platform/docs/blob/main/images/Dashboard.png)
 &nbsp;
 
-### Next tutorial - [Projects](https://github.com/asimovo-platform/docs/wiki/Projects)
-See our next tutorial about how to view and manage your Projects. This tutorial will make you familiar with how to use and manage your projects in the Asimovo RoboDevOps Cloud Platform.
+### Next tutorial - [Workstation](https://github.com/asimovo-platform/docs/wiki/Workstation)
+See our next tutorial about your Workstation. This tutorial will make you familiar with how to use your Workstation in the Asimovo RoboDevOps Cloud Platform.
 
 &nbsp;
 ---
