@@ -7,30 +7,27 @@
 
 ### How to use the Asimovo Cloud Platform
 1. [Dashboard](https://github.com/asimovo-platform/docs/wiki/Dashboard)
-2. [Projects](https://github.com/asimovo-platform/docs/wiki/Projects)
 
-    2.1 [Create new project](https://github.com/asimovo-platform/docs/wiki/Create-new-project)
+2. [Workstation](https://github.com/asimovo-platform/docs/wiki/Workstation)
 
-3. [Workstation](https://github.com/asimovo-platform/docs/wiki/Workstation)
+3. [Assets](https://github.com/asimovo-platform/docs/wiki/Assets)
 
-4. [Assets](https://github.com/asimovo-platform/docs/wiki/Assets)
-
-    4.1 [Asset library](https://github.com/asimovo-platform/docs/wiki/Asset-library)
+    3.1 [Asset library](https://github.com/asimovo-platform/docs/wiki/Asset-library)
    
-    4.2 [Asset management](https://github.com/asimovo-platform/docs/wiki/Asset-management)
+    3.2 [Asset management](https://github.com/asimovo-platform/docs/wiki/Asset-management)
 
     
-5. [Simulations](https://github.com/asimovo-platform/docs/wiki/Simulations)
+4. [Simulations](https://github.com/asimovo-platform/docs/wiki/Simulations)
 
-    5.1 [Create new simulation configuration](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation-configuration)
+    4.1 [Create new simulation configuration](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation-configuration)
 
-    5.2 [Running a simulation](https://github.com/asimovo-platform/docs/wiki/Running-a-simulation)
+    4.2 [Running a simulation](https://github.com/asimovo-platform/docs/wiki/Running-a-simulation)
 
-    5.3 [How to run a simulation with your own assets](https://github.com/asimovo-platform/docs/wiki/How-to-run-a-simulation-with-your-own-assets)
+    4.3 [How to run a simulation with your own assets](https://github.com/asimovo-platform/docs/wiki/How-to-run-a-simulation-with-your-own-assets)
 
-    5.4 [Results](https://github.com/asimovo-platform/docs/wiki/Results)
+    4.4 [Results](https://github.com/asimovo-platform/docs/wiki/Results)
 
-6. [Wiki](https://github.com/asimovo-platform/docs/wiki/Wiki)
+5. [Wiki](https://github.com/asimovo-platform/docs/wiki/Wiki)
 
 
 ### Extra
