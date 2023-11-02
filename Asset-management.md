@@ -1,4 +1,4 @@
-This tutorial will tutorial you familiar with how to manage your assets.
+This tutorial will make you familiar with how to manage your assets.
 
 &nbsp;
 ### Upload new asset
