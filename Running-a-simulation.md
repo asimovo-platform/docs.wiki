@@ -1,4 +1,4 @@
-The first step of this tutorial is to create a new simulation configuration [Create new simulation configuration](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation-configuration). 
+The first step of this tutorial is to create a new simulation configuration: [Create new simulation configuration](https://github.com/asimovo-platform/docs/wiki/Create-new-simulation-configuration). 
 
 &nbsp;
 ### Step 1: Create a New Simulation Configuration
