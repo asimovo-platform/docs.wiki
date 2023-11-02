@@ -4,7 +4,7 @@ In this tutorial you will learn about how to use and manage your Workstation in 
 
 After logging, the following page greets you. This is the home page of your Workstation.
 
-<img src="https://github.com/asimovo-platform/docs/blob/main/images/workspace_page.png"  width="800">
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/home_page_quick_start.png"  width="830">
 
 &nbsp;
 ### Assets
