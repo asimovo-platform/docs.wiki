@@ -5,19 +5,19 @@ In this tutorial, you will learn the basics of using the Asimovo RoboDevOps Clou
 
 You can get started by navigating to the page [asimovo.com](https://asimovo.com/). Once there, click on the **Login** field at the top bar.
 
-<img src="https://github.com/asimovo-platform/docs/blob/main/images/main_page.png"  width="800">
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/quickstart_main_page.png"  width="830">
 
 &nbsp;
 
 This will take you to the login page of Asimovo, where you can enter your login credentials:
 
-<img src="https://github.com/asimovo-platform/docs/blob/main/images/login_page.png"  width="800">
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/quickstart_login_page.png"  width="830">
 
 &nbsp;
 
-After logging in, you arrive at the main page of your Workstation:
+After logging in, you arrive at the home page of your Workstation:
 
-<img src="https://github.com/asimovo-platform/docs/blob/main/images/landing_page.png"  width="800">
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/quickstart_home_screen.png"  width="830">
 
 &nbsp;
 
@@ -32,13 +32,13 @@ As the first step to start your simulation you will download some assets to be a
 
 A new window opens where you can select robot, environment and component assets to be added to your Workstation.
 
-<img src="https://github.com/asimovo-platform/docs/blob/main/images/asset_library.png" width="800">
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/quickstart_asset_library.png" width="830">
 
 &nbsp;
 
 Select the **Simple red rover** from the robot assets, the **Maze** from the environment assets and the **Navigation stack for simple red rover** from the component assets. After selected all three, click on the **Add 3 selected assets** button on the bottom of the page. 
 
-<img src="https://github.com/asimovo-platform/docs/blob/main/images/quickstart_guide_add_selected_assets.png" width="800">
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/quickstart_select_asset.png" width="830">
 
 &nbsp;
 
