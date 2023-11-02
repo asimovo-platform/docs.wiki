@@ -31,9 +31,7 @@ Here you will find various information helping you to use the Asimovo RoboDevOps
 
     4.2 [Running a simulation](https://github.com/asimovo-platform/docs/wiki/Running-a-simulation)
 
-    4.3 [How to run a simulation with your own assets](https://github.com/asimovo-platform/docs/wiki/How-to-run-a-simulation-with-your-own-assets)
-
-    4.4 [Results](https://github.com/asimovo-platform/docs/wiki/Results)
+    4.3 [Results](https://github.com/asimovo-platform/docs/wiki/Results)
 
 5. [Wiki](https://github.com/asimovo-platform/docs/wiki/Wiki)
 &nbsp;
