@@ -52,8 +52,11 @@ After the assets are added you will be able to see them in your Workstation by u
 Click on **Simulation Configurations** button on the left bar. This opens the page showing the simulation configurations already available in your Workstation. Currently, this overview is empty. Click on **Add New Simulation Configuration** on the top right corner of the page and select **Create New Sim Config**. This opens a new window guiding you through the process.
 
 
+<img src="https://github.com/asimovo-platform/docs/blob/main/simulation_images/name_simconfig.png"  width="830">
 
-On the first page set the name of your simulation to *"My first simulation"*. Choose *"ROS2 Humble - Gazebo Fortress"* as the platform configuration. Choose the *Discard results* option. In the description field, you can introduce your simulation as *"This is my very first simulation using the Asimovo Cloud Platform"*. Then click on **Continue** to proceed.
+&nbsp;
+
+On the first page set the name of your simulation to *"First simulation in Asimovo"*. Choose *"ROS2 Humble - Gazebo Fortress"* as the platform configuration. In the description field, you can introduce your simulation as *"This is my very first simulation using the Asimovo Cloud Platform"*. Then click on **Continue** to proceed.
 
 
 
@@ -63,9 +66,15 @@ On the next page you can select the assets you would like to add to your simulat
 
 On the next page leave everything as is and click on **Save & Start simulation**. 
 
+<img src="https://github.com/asimovo-platform/docs/blob/main/simulation_images/assets_selected.png"  width="830">
+
+&nbsp;
 
 Wait until your simulation starts up. Then you will see the page with your simulation running. 
 
+<img src="https://github.com/asimovo-platform/docs/blob/main/simulation_images/red_rover_moving.png"  width="830">
+
+&nbsp;
 
 With a Freemium account you have two hours for every simulation. After two hours your simulation is automatically stopped. The time left is indicated on the top right area of your screen. If you want to finish the simulation earlier, you can click on the **End Simulation** button located on the top left.
 
