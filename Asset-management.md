@@ -1,14 +1,20 @@
-This tutorial will make you familiar with how to manage your assets.
+This tutorial will teach you how to manage your assets. You will learn how to upload your own assets to the Asimovo platform, how to modify them, and how to combine them.
 
 &nbsp;
 ### Upload new asset
-You can upload a new asset to the Asimovo platform by navigating to the asset page in your Workstation (as described in the [Workstation](https://github.com/asimovo-platform/docs/wiki/Workstation) tutorial you have Robots, Environments and Components) and clicking on Add New Asset then choosing the Upload your own Asset option. 
+To upload a new asset to the Asimovo platform, follow these steps:
 
+  1. Navigate to the corresponding asset page, as described in the [Workstation](https://github.com/asimovo-platform/docs/wiki/Workstation), which includes Robots, Environments, and Components.
 
-This opens a window that will guide you through the process of uploading your asset.
+  2. On the asset page, click on "Add Robot/Environment/Component."
 
+  3. Choose the "Upload" option.
 
-When uploading your asset you have to define a few details. You have to set the asset type, the asset name and upload the folder or files you want to be part of your asset. Optionally, you can set the version of your asset and indicate which ROS and Gazebo software versions it is compatible with. Furthermore, you can add tags, give a short description about it and add images that are to be shown in your library for the asset.
+  4. This action will open a window that will guide you through the process of uploading your asset. You need to provide a name for your new asset and select the file or folder that comprises your asset.
+
+  5. When you upload a new asset, a new Manifest file is automatically created. It is recommended to edit this Manifest file to configure your asset further. You can learn how to use a Manifest file in this [tutorial](https://github.com/asimovo-platform/docs/wiki/Manifest-file). 
+
+Now that you have successfully uploaded your asset, you can proceed to create a Simulation configuration, add this asset to it, and start a simulation.
 
 &nbsp;
 ### Save asset to the Asset library (This feature is not available yet)
@@ -21,7 +27,7 @@ After clicking on Save to Library a window opens where you can select to which a
 
 &nbsp;
 ### Modify asset
-You can modify assets that are downloaded to your Workstation by navigating to the location of the file you want to change. You can do this in different ways. You can either open the overview page of your asset or go to the page detailing your asset. Once there click on *Open file location* and you will be navigated to the location of your asset in a file browser.
+You can modify assets that are downloaded to your Workstation by navigating to the location of the file you want to change. You can do this by going to the page detailing your asset, once there click on *Open file location* and you will be navigated to the location of your asset in a file browser.
 
 You have multiple options for editing the file. You can either use a simple file editor, or you can also access a well functional code editor.
 
