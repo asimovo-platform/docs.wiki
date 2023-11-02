@@ -90,6 +90,8 @@ To ensure the Gazebo web viewer works correctly on the Asimovo platform, follow 
 3. Try to complete escape from the maze!
 <img src="https://github.com/asimovo-platform/docs/blob/main/simulation_images/publishposeresized.png"  width="830">
 
+&nbsp;
+
 <img src="https://github.com/asimovo-platform/docs/blob/main/simulation_images/send_pose.png"  width="830">
 
 
