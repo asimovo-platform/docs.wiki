@@ -7,32 +7,7 @@ Example Manifest File
 
 Here's an example of a manifest file in YAML format:
 
-yaml
-
-name: "robot_arm"
-displayName: "Panda arm"
-description: "This is a robot arm, the model is made by Open Robotics."
-version: "1.0.1"
-license: "CC BY 4.0"
-tags:
-  - "Robot"
-created: "2023-05-23T14:05:00-02:00"
-lastEdited: "2023-05-23T14:16:00-02:00"
-repackaged: "2023-05-23T14:16:00-02:00"
-size: "0.3m*0.3m*1.15m"
-asset-type: "Robot"
-ROS-compatibility: 
-  - "ROS 2 Humble Hawksbill"
-  - "ROS 2 Galactic Geochelone"
-  - "ROS 2 Iron Irwini"
-  - "ROS 2 Foxy Fitzroy"
-simulator-compatibility:
-  - "Gazebo Fortress"
-  - "Gazebo Citadel"
-source: "Public"
-creator: "Asimovo"
-image_filenames: 
- - "1.png"
+![](https://github.com/asimovo-platform/docs/blob/main/images/manifest_file_panda_arm.png)
 
 ### Explanation of Fields
 
