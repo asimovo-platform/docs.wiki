@@ -1,7 +1,8 @@
-Understanding and Using Manifest Files in Robotics Simulation
-Introduction
+In this tutorial you will understand how to use Manifest Files in Asimovo
 
-A manifest file is a metadata file that provides essential information about an asset used in a simulation environment. In the context of robotics simulation, an asset can be a robot, an environment, or a component. The manifest file helps users and systems understand the properties, compatibility, and other details of the asset.
+### Introduction
+
+A manifest file is a metadata file that provides essential information about an asset used in a simulation environment. In Asimovo an asset can be a robot, an environment, or a component. The manifest file helps Asimovo to understand the properties, compatibility, and other details of the asset.
 Example Manifest File
 
 Here's an example of a manifest file in YAML format:
@@ -33,7 +34,7 @@ creator: "Asimovo"
 image_filenames: 
  - "1.png"
 
-Explanation of Fields
+### Explanation of Fields
 
     name: A unique identifier for the asset.
     displayName: A human-readable name for the asset.
@@ -50,14 +51,10 @@ Explanation of Fields
     creator: The creator or organization that developed the asset.
     image_filenames: A list of filenames for images representing the asset.
 
-How to Use a Manifest File
+### How to Use a Manifest File
 
     Create a Manifest File: When creating a new asset, define its properties in a YAML file following the structure above.
     Read a Manifest File: To understand an asset's properties, open its manifest file and review the details.
     Edit a Manifest File: To update an asset's properties, edit the corresponding fields in the manifest file and update the lastEdited timestamp.
     Compatibility Check: Before using an asset in your simulation, check the ROS-compatibility and simulator-compatibility fields to ensure it works with your setup.
     Asset Visualization: Use the image_filenames field to find and display images of the asset.
-
-Conclusion
-
-Manifest files are crucial for managing and understanding assets in a robotics simulation platform. By creating and maintaining accurate manifest files, users can ensure seamless integration and compatibility between different assets and simulation environments.
