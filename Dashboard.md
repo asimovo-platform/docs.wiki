@@ -2,10 +2,12 @@ In this tutorial, you will learn about the Dashboard page of the Asimovo RoboDev
 
 &nbsp;
 
-On the Dashboard page you are able to see an overview about your workstation assets, simulation configurations as well as the storage and simulation credits that are available for you.
+On the Dashboard page, you have an overview of your workstation assets and simulation configurations. Additionally, you can see the available storage and simulation credits. This dashboard provides a quick summary of your ongoing projects, assets, simulations, and your Asimovo usage metrics.
 
 &nbsp;
+
 ![Asimovo Dashboard](https://github.com/asimovo-platform/docs/blob/main/images/Dashboard.png)
+
 &nbsp;
 
 ### Next tutorial - [Workstation](https://github.com/asimovo-platform/docs/wiki/Workstation)
