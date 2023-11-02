@@ -19,7 +19,7 @@ Once on the running simulation page, you have access to the following:
 
 In the image below you can see an example of a layout for a rover simulation with Foxglove as an add-on.
 
-<img src="https://github.com/asimovo-platform/docs/blob/main/images/simulation_page.png"  width="800">
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/layout_simulation.png"  width="830">
 
 &nbsp;
 
