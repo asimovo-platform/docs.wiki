@@ -9,7 +9,7 @@ In the asset library you can see assets that are available to add to your Workst
 
 &nbsp;
 
-You can sort the list of assets by name or added date. You can also filter by licence type, source and complexity. 
+You can sort the list of assets by name or added date.
 
 Select the assets you want to add by clicking on them. Unselect an asset by clicking on it again. You can select multiple assets and multiple types of assets. Finally click on the **Add selected assets** field at the bottom to add them to your Workstation.
 
