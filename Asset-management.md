@@ -29,6 +29,9 @@ After clicking on Save to Library a window opens where you can select to which a
 ### Modify asset
 You can modify assets that are downloaded to your Workstation by navigating to the location of the file you want to change. You can do this by going to the page detailing your asset, once there click on *Open file location* and you will be navigated to the location of your asset in a file browser.
 
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/edit_asset.png"  width="830">
+
+&nbsp;
 You have multiple options for editing the file. You can either use a simple file editor, or you can also access a well functional code editor.
 
 
