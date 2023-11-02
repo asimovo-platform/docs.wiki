@@ -11,13 +11,13 @@ By using our platform you don’t have to worry about loosing rights to your IP.
 ### Assets in your Workstation
 On the left bar of your Workstation you can overview the assets that belong to your Workstation. By choosing **Robots** you can view and manage your robot assets, by choosing **Environments** you can view and manage your environment assets and by choosing **Components** you can view and manage your component assets.
 
-<img src="https://github.com/asimovo-platform/docs/blob/main/images/workspaces_robot_assets_view.png"  width="800">
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/workstation_view_robot_assets.png"  width="830">
 
 &nbsp;
 
-You can add new assets to your Workstation by clicking on the **New Asset** button on the top bar, or by navigating to the page detailing your assets (Robots, Environments and Components on the left bar) and clicking on **Add New Robot/Environment/Component**.
+You can add new assets to your Workstation by navigating to the page detailing your assets (Robots, Environments and Components on the left bar) and clicking on **Add New Robot/Environment/Component**.
 
-<img src="https://github.com/asimovo-platform/docs/blob/main/images/workspaces_robot_assets_view_add_asset.png"  width="800">
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/workstation_add_asset.png"  width="830">
 
 &nbsp;
 
