@@ -5,7 +5,7 @@ In the asset library you can see assets that are available to add to your Workst
 * **Environments**: assets that you can use to serve as worlds for your simulation.
 * **Components**: assets that are neither Robots nor Environments. These can be for instance navigation solutions, bringup scripts or other custom ROS2 packages.
 
-<img src="https://github.com/asimovo-platform/docs/blob/main/images/asset_library.png"  width="900">
+<img src="https://github.com/asimovo-platform/docs/blob/main/images/asset_library_asimovo.png"  width="830">
 
 &nbsp;
 
