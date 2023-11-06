@@ -3,7 +3,6 @@ In this tutorial you will understand how to use Manifest Files in Asimovo
 ### Introduction
 
 A manifest file is a metadata file that provides essential information about an asset used in a simulation environment. In Asimovo an asset can be a robot, an environment, or a component. The manifest file helps Asimovo to understand the properties, compatibility, and other details of the asset.
-Example Manifest File
 
 Here's an example of a manifest file in YAML format:
 
