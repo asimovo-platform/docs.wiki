@@ -31,4 +31,4 @@ Here's an example of a manifest file in YAML format:
     Read a Manifest File: To understand an asset's properties, open its manifest file and review the details.
     Edit a Manifest File: To update an asset's properties, edit the corresponding fields in the manifest file and update the lastEdited timestamp.
     Compatibility Check: Before using an asset in your simulation, check the ROS-compatibility and simulator-compatibility fields to ensure it works with your setup.
-    Asset Visualization: Use the image_filenames field to find and display images of the asset.
+    Asset Visualization: Use the image_filenames field to find and display images of the asset in the Asimovo UI.
