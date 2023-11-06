@@ -26,17 +26,17 @@ Here's an example of a manifest file in YAML format:
 
    **size:** The physical dimensions of the asset.
 
-   ** asset-type:** The type of asset (e.g., Robot, Environment, Component).
+   **asset-type:** The type of asset (e.g., Robot, Environment, Component).
 
-   ** ROS-compatibility:** A list of ROS (Robot Operating System) versions compatible with the asset.
+   **ROS-compatibility:** A list of ROS (Robot Operating System) versions compatible with the asset.
 
    **simulator-compatibility:** A list of simulation environments compatible with the asset.
 
-   ** source:** The source of the asset (e.g., Public, Private).
+   **source:** The source of the asset (e.g., Public, Private).
 
-   ** creator:** The creator or organization that developed the asset.
+   **creator:** The creator or organization that developed the asset.
 
-   ** image_filenames:** A list of filenames for images representing the asset.
+   **image_filenames:** A list of filenames for images representing the asset.
 
 ### How to Use a Manifest File
 
