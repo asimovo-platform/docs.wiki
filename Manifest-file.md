@@ -10,20 +10,33 @@ Here's an example of a manifest file in YAML format:
 
 ### Explanation of Fields
 
-    name: A unique identifier for the asset.
-    displayName: A human-readable name for the asset.
-    description: A brief description of the asset.
-    version: The version number of the asset.
-    license: The license under which the asset is distributed.
-    tags: Keywords associated with the asset.
-    created, lastEdited, repackaged: Timestamps indicating when the asset was created, last edited, and repackaged.
-    size: The physical dimensions of the asset.
-    asset-type: The type of asset (e.g., Robot, Environment, Component).
-    ROS-compatibility: A list of ROS (Robot Operating System) versions compatible with the asset.
-    simulator-compatibility: A list of simulation environments compatible with the asset.
-    source: The source of the asset (e.g., Public, Private).
-    creator: The creator or organization that developed the asset.
-    image_filenames: A list of filenames for images representing the asset.
+   **name:** A unique identifier for the asset.
+
+   **displayName:** A human-readable name for the asset.
+
+   **description:** A brief description of the asset.
+
+   **version:** The version number of the asset.
+
+   **license:** The license under which the asset is distributed.
+
+   **tags:** Keywords associated with the asset.
+
+   **created, lastEdited, repackaged:** Timestamps indicating when the asset was created, last edited, and repackaged.
+
+   **size:** The physical dimensions of the asset.
+
+   ** asset-type:** The type of asset (e.g., Robot, Environment, Component).
+
+   ** ROS-compatibility:** A list of ROS (Robot Operating System) versions compatible with the asset.
+
+   **simulator-compatibility:** A list of simulation environments compatible with the asset.
+
+   ** source:** The source of the asset (e.g., Public, Private).
+
+   ** creator:** The creator or organization that developed the asset.
+
+   ** image_filenames:** A list of filenames for images representing the asset.
 
 ### How to Use a Manifest File
 
