@@ -27,12 +27,12 @@ Here's an example of a manifest file in YAML format:
 
 ### How to Use a Manifest File
 
- Create a Manifest File: When creating a new asset, define its properties in a YAML file following the structure above.
+ **Create a Manifest File:** When creating a new asset, define its properties in a YAML file following the structure above.
 
- Read a Manifest File: To understand an asset's properties, open its manifest file and review the details.
+ **Read a Manifest File:** To understand an asset's properties, open its manifest file and review the details.
 
- Edit a Manifest File: To update an asset's properties, edit the corresponding fields in the manifest file and update the lastEdited timestamp.
+ **Edit a Manifest File:** To update an asset's properties, edit the corresponding fields in the manifest file and update the lastEdited timestamp.
 
- Compatibility Check: Before using an asset in your simulation, check the ROS-compatibility and simulator-compatibility fields to ensure it works with your setup.
+ **Compatibility Check:** Before using an asset in your simulation, check the ROS-compatibility and simulator-compatibility fields to ensure it works with your setup.
 
- Asset Visualization: Use the image_filenames field to find and display images of the asset in the Asimovo UI.
+ **Asset Visualization:** Use the image_filenames field to find and display images of the asset in the Asimovo UI.
