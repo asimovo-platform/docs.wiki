@@ -41,7 +41,7 @@ To share your workstation, simply follow these steps:
  
 ### We Value Your Feedback
 
-At Asimovo, we're continuously exploring ways to make collaboration more seamless and secure. If you have any suggestions or ideas, we would love to hear from you! Reach out to us at [info@aismovo.com](mailto:info@aismovo.com)
+At Asimovo, we're continuously exploring ways to make collaboration more seamless and secure. If you have any suggestions or ideas, we would love to hear from you! Reach out to us at [info@asimovo.com](mailto:info@asimovo.com)
 
  
 ### Final Thoughts
