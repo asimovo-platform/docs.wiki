@@ -13,7 +13,7 @@ Before diving into the technical details, it's important to recognize how shared
 
   **Real-Time Collaboration:** Work on your project with a colleague, simultaneously. Perfect for pair programming or joint problem-solving sessions.
 
-  **Instant Assistance:** When you're stuck, a teammate can jump right into your environment and help you out, without any delays or setup hassles.
+  **Instant Assistance:** When you're stuck, a teammate can jump right into your environment and help you out, without any delays or setup issues.
 
   **Live Feedback:** Present your work-in-progress and get immediate feedback, making it easy to iterate and improve on the fly.
 
