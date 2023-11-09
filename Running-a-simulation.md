@@ -106,6 +106,12 @@ To ensure the Gazebo web viewer works correctly on the Asimovo platform, follow 
 
 That's it! You've successfully configured and started your simulation in Asimovo.
 
+&nbsp;
+### Video Demonstration
+
+For a visual walkthrough of this tutorial, watch our video here: [Simulation Tutorial in Asimovo](https://www.youtube.com/watch?v=-qyBzdm1bbg). This video will guide you through each step, showing you exactly how to set up and run your simulation.
+
+
 ### Next tutorial - [Results](https://github.com/asimovo-platform/docs/wiki/Results)
 See our next tutorial about your Results. This tutorial will make you familiar with how to view, use and download the results in the Asimovo RoboDevOps Cloud Platform.
 
