@@ -1,7 +1,10 @@
 ### Share and Collaborate in Real-Time
 
-In the dynamic world of robotic development, collaboration is key. Recognizing this, Asimovo is excited to introduce a new feature that allows sharing full access to your workstation with others, facilitating real-time collaboration and assistance. This feature can be beneficial for team projects, troubleshooting, and instant feedback. 
-While we're still growing and learning, this addition is a small yet significant step towards enhancing teamwork and collaboration.
+In the dynamic world of robotic development, collaboration is key. 
+
+Recognizing this, Asimovo is excited to introduce a new feature that allows sharing full access to your workstation with others, facilitating real-time collaboration and assistance.
+
+This feature can be beneficial for team projects, troubleshooting, and instant feedback. 
 
  
 ### Step 1: Understanding the Power of Shared Access
