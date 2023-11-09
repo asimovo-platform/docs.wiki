@@ -7,7 +7,7 @@ Recognizing this, Asimovo is excited to introduce a new feature that allows shar
 This feature can be beneficial for team projects, troubleshooting, and instant feedback. 
 
  
-### Step 1: Understanding the Power of Shared Access
+### Understanding the Power of Shared Access
 
 Before diving into the technical details, it's important to recognize how shared workstation access can revolutionize your workflow:
 
@@ -20,7 +20,7 @@ Before diving into the technical details, it's important to recognize how shared
 Remember, this feature is in active Beta testing, meaning you and your collaborators will have the same level of access to the workstation.
 
  
-### Step 2: Sharing Your Workstation
+### Sharing Your Workstation
 
 To share your workstation, simply follow these steps:
 
