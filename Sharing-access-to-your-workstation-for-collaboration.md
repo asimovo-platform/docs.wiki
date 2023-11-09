@@ -34,7 +34,7 @@ To share your workstation, simply follow these steps:
 
  **Security:** Given that this method involves sharing your personal Asimovo account credentials, it's essential to proceed with caution. Ensure that you trust the person with whom you're sharing access.
 
- **Full Access:** Your collaborator will have the same access as you, meaning they can modify, delete, or change any aspect of the workstation or project. They also will be able to start and terminate any process that is running in the workstation, including simulations and ROS2 nodes. Clear guidelines and trust are essential.
+ **Full Access:** Your collaborator will have the same access as you, meaning they can modify, delete, or change any aspect of the workstation or project. They also will be able to start and terminate any process that is running in the workstation, including Gazebo simulations and ROS2 nodes. Clear guidelines and trust are essential.
 
  **Beta Feature:** As this is a beta feature, expect continuous updates and improvements. Your feedback is crucial for its improvement.
 
