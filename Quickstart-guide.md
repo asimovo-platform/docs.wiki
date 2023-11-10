@@ -84,8 +84,3 @@ Now you are familiar with the process of starting a simulation with assets downl
 &nbsp;
 ### Next tutorial - [Dashboard](https://github.com/asimovo-platform/docs/wiki/Dashboard)
 With the next section of the tutorials you can start discovering the functionalities of the Asimovo RoboDevOps Cloud Platform in more detail. You will learn about the Dashboard page of the platform in the next tutorial.
-
-&nbsp;
----
-
-We hope you enjoyed this tutorial and learned useful information about the Asimovo RoboDevOps Cloud Platform. To get started using the platform please go to [https://asimovo.com/getting-started](https://asimovo.com/getting-started/). For more information please visit our website [https://asimovo.com](https://asimovo.com) or contact us by email on [info@asimovo.com](info@asimovo.com).
