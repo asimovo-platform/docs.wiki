@@ -81,5 +81,5 @@ With a Freemium account you have two hours for every simulation. After two hours
 Now you are familiar with the process of starting a simulation with assets downloaded from the Asset library. Good job, and have fun using the platform!
 
 &nbsp;
-### Next tutorial - [Dashboard](https://github.com/asimovo-platform/docs/wiki/Dashboard)
-With the next section of the tutorials you can start discovering the functionalities of the Asimovo RoboDevOps Cloud Platform in more detail. You will learn about the [Dashboard](https://github.com/asimovo-platform/docs/wiki/Dashboard) page of the platform in the next tutorial.
+### Next tutorial - [Glossary](https://github.com/asimovo-platform/docs/wiki/Glossary)
+With the next section of the tutorials you can start discovering the functionalities of the Asimovo RoboDevOps Cloud Platform in more detail. You will learn about the [Glossary](https://github.com/asimovo-platform/docs/wiki/Glossary) page of the platform in the next tutorial.
