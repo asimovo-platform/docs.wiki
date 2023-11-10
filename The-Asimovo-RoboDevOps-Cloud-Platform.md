@@ -59,6 +59,7 @@ Our platform is launching soon. Access at the moment is only for our Beta custom
 &nbsp;
 ### Next tutorial - [Quickstart guide](https://github.com/asimovo-platform/docs/wiki/Quickstart-guide)
 See our next tutorial about how to get started using our product. This tutorial will make you familiar with the core functionalities of the platform by guiding you through the process of setting up and starting your first simulation.
+
 &nbsp;
 ---
 
