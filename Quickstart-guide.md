@@ -83,7 +83,6 @@ Now you are familiar with the process of starting a simulation with assets downl
 &nbsp;
 ### Next tutorial - [Glossary](https://github.com/asimovo-platform/docs/wiki/Glossary)
 With the next section of the tutorials you can start discovering the functionalities of the Asimovo RoboDevOps Cloud Platform in more detail. You will learn about the [Glossary](https://github.com/asimovo-platform/docs/wiki/Glossary) page of the platform in the next tutorial.
-
 &nbsp;
 ---
 
