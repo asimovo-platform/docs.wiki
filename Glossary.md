@@ -38,7 +38,6 @@ Anything that we provision on our systems that runs software and consumes comput
 &nbsp;
 ### Next tutorial - [Dashboard](https://github.com/asimovo-platform/docs/wiki/Dashboard)
 With the next section of the tutorials you can start discovering the functionalities of the Asimovo RoboDevOps Cloud Platform in more detail. You will learn about the [Dashboard](https://github.com/asimovo-platform/docs/wiki/Dashboard) page of the platform in the next tutorial.
-
 &nbsp;
 ---
 
