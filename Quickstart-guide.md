@@ -78,9 +78,8 @@ Wait until your simulation starts up. Then you will see the page with your simul
 
 With a Freemium account you have two hours for every simulation. After two hours your simulation is automatically stopped. The time left is indicated on the top right area of your screen. If you want to finish the simulation earlier, you can click on the **End Simulation** button located on the top left.
 
-
 Now you are familiar with the process of starting a simulation with assets downloaded from the Asset library. Good job, and have fun using the platform!
 
 &nbsp;
 ### Next tutorial - [Dashboard](https://github.com/asimovo-platform/docs/wiki/Dashboard)
-With the next section of the tutorials you can start discovering the functionalities of the Asimovo RoboDevOps Cloud Platform in more detail. You will learn about the Dashboard page of the platform in the next tutorial.
+With the next section of the tutorials you can start discovering the functionalities of the Asimovo RoboDevOps Cloud Platform in more detail. You will learn about the [Dashboard](https://github.com/asimovo-platform/docs/wiki/Dashboard) page of the platform in the next tutorial.
