@@ -114,3 +114,7 @@ For a visual walkthrough of this tutorial, watch our video here: [How to start a
 ### Next tutorial - [Results](https://github.com/asimovo-platform/docs/wiki/Results)
 See our next tutorial about your Results. This tutorial will make you familiar with how to view, use and download the results in the Asimovo RoboDevOps Cloud Platform.
 
+&nbsp;
+---
+
+We hope you enjoyed this tutorial and learned useful information about the Asimovo RoboDevOps Cloud Platform. To get started using the platform please go to [https://asimovo.com/getting-started](https://asimovo.com/getting-started/). For more information please visit our website [https://asimovo.com](https://asimovo.com) or contact us by email on [info@asimovo.com](info@asimovo.com).
