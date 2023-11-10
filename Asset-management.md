@@ -56,6 +56,10 @@ The Asimovo RoboDevOps Cloud Platform allows you to share your assets with speci
 
 Sharing means that the asset is made available in Asset Libraries accessible only by the designated people associated with the Library. For example, there is an Asset Library associated with your Workstation, to which you can invite other users. Similarly, there is a public Asset Library, for any assets you choose to share publicly.
 
+### Video Demonstration
+
+For a visual walkthrough of this tutorial, watch our video here: [How to upload your own assets to Asimovo](https://www.youtube.com/watch?v=pBoZC8mUq6g).
+
 &nbsp;
 ---
 
