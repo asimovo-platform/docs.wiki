@@ -35,3 +35,6 @@ While running a simulation you can save a wide range of data types, including ro
 Anything that we provision on our systems that runs software and consumes computational resources like CPU and memory. Examples of this is the Workstation or the Simulation Workstation.
 
 
+&nbsp;
+### Next tutorial - [Dashboard](https://github.com/asimovo-platform/docs/wiki/Dashboard)
+With the next section of the tutorials you can start discovering the functionalities of the Asimovo RoboDevOps Cloud Platform in more detail. You will learn about the [Dashboard](https://github.com/asimovo-platform/docs/wiki/Dashboard) page of the platform in the next tutorial.
