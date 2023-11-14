@@ -33,7 +33,10 @@ Here you will find various information helping you to use the Asimovo RoboDevOps
 
     4.3 [Results](https://github.com/asimovo-platform/docs/wiki/Results)
 
-5. [Wiki](https://github.com/asimovo-platform/docs/wiki/Wiki)
+5. [Collaboration](https://github.com/asimovo-platform/docs/wiki/Collaborate-in-Real%E2%80%90Time)
+
+6. [Wiki](https://github.com/asimovo-platform/docs/wiki/Wiki)
+
 &nbsp;
 
 ### Extra
