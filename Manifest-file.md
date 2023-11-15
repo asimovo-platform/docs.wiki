@@ -30,7 +30,7 @@ Here's an example of a manifest file in YAML format:
 
    **ROS-compatibility:** A list of ROS (Robot Operating System) versions compatible with the asset.
 
-   **simulator-compatibility:** A list of simulation environments compatible with the asset.
+   **simulator-compatibility:** A list of Gazebo versions compatible with the asset.
 
    **source:** The source of the asset (e.g., Public, Private).
 
