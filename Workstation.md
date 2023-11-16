@@ -2,7 +2,7 @@ In this tutorial you will learn about how to use and manage your Workstation in 
 
 &nbsp;
 
-After logging, the following page greets you. This is the home page of your Workstation.
+After logging, the following page greets you. This is the home page of your Workstation. You will find a quick start guide and a list of Configurations that are available to you on the platform.
 
 <img src="https://github.com/asimovo-platform/docs/blob/main/images/quickstart_home_screen.png"  width="830">
 
