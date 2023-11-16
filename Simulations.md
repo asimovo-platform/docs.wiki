@@ -24,7 +24,7 @@ In the image below you can see an example of a layout for a rover simulation wit
 &nbsp;
 
 
-You can modify this layout to fit your needs. You can remove panels or add new ones, you can move and snap them flexibly.
+You can modify this layout to fit your needs. You can remove panels or add new ones, you can move and snap them flexibly. New panels can be added through 'Tools' in the top menu bar.
 
 &nbsp;
 ### Results
