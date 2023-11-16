@@ -1,42 +1,49 @@
+Collaborate in real time by using a shared Asimovo project account. 
+&nbsp;
 ### 1. How to share access
 
 To share full access you need to share your Asimovo account credentials: email and password with the person you trust.
- 
+
+&nbsp;
 ### 2. Reasons to collaborate
 
-  **Work simultaneously** 
+*  **Work simultaneously** 
 
-Work on your project with a colleague, simultaneously.
+     Work on your project with a colleague, simultaneously.
 
-  **Instant Assistance** 
+*  **Instant Assistance** 
 
-Stuck? A teammate can jump right into your environment and help you out, without any delays or setup issues.
+     Stuck? A teammate can jump right into your environment and help you out, without any delays or setup issues.
 
 
-  **Live Feedback** 
+*  **Live Feedback** 
 
-Present your work in progress and get immediate feedback, making it easy to iterate and improve on the fly.
+     Present your work in progress and get immediate feedback, making it easy to iterate and improve on the fly.
+
+&nbsp;
 
 
  
 ### 3. Considerations and warnings
 
- **Live editing** 
+*  **Live editing** 
 
-Code-editor tool has a live view for all users in a workstation, so you can use it to see changes of each other in live mode. Consider using code-editor over the file browser.
+     Code-editor tool has a live view for all users in a workstation, so you can use it to see changes of each other in live mode. Consider using code-editor over the file browser.
 
- **Coordination is Key** 
+* **Coordination is Key** 
 
-Once shared, coordinate with your collaborator to avoid conflicting actions. Since both of you have the same access level, communication is essential to avoid any accidental overwrites.
+     Once shared, coordinate with your collaborator to avoid conflicting actions. Since both of you have the same access level, communication is essential to avoid any accidental overwrites.
 
- **Access level** 
+ * **Access level** 
 
-The person you shared your credentials with and you will have the same access level. Once shared, coordinate with your collaborator to avoid conflicting actions.
-Your collaborators can modify, delete, or change any aspect of the workstation. They also will be able to start and terminate any process that is running in the workstation, including Gazebo simulations and ROS2 nodes.
+     The person you shared your credentials with and you will have the same access level. Once shared, coordinate with your collaborator to avoid conflicting actions.
+     Your collaborators can modify, delete, or change any aspect of the workstation. They also will be able to start and terminate any process that is running in the workstation, including Gazebo simulations and ROS2 nodes.
 
- **Security** 
+* **Security** 
 
-Share your Asimovo account credentials with caution. Make sure you trust the person with whom you are sharing.
+     Share your Asimovo account credentials with caution. Make sure you trust the person with whom you are sharing.
+
+&nbsp;
 
  
 ### We Value Your Feedback
