@@ -2,7 +2,7 @@ Collaborate in real time by using a shared Asimovo project account.
 &nbsp;
 ### 1. How to share access
 
-To share full access you need to share your Asimovo account credentials: email and password with the person you trust.
+To share full access you need to create a project account and share the Asimovo account credentials: email and password with the person you trust.
 
 &nbsp;
 ### 2. Reasons to collaborate
