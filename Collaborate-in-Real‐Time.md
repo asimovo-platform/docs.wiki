@@ -36,7 +36,7 @@ To share full access you need to create a project account and share the Asimovo 
 
  * **Access level** 
 
-     The person you shared your credentials with and you will have the same access level. Once shared, coordinate with your collaborator to avoid conflicting actions.
+     You and the person you shared your credentials with will have the same access level. Once shared, coordinate with your collaborator to avoid conflicting actions.
      Your collaborators can modify, delete, or change any aspect of the workstation. They also will be able to start and terminate any process that is running in the workstation, including Gazebo simulations and ROS2 nodes.
 
 * **Security** 
