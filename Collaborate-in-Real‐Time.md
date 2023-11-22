@@ -52,4 +52,7 @@ Collaboration is currently a beta feature, your feedback is crucial to improve i
 
 Reach out to us at [info@asimovo.com](mailto:info@asimovo.com)
 
+&nbsp;
+### Next tutorial - [Wiki](https://github.com/asimovo-platform/docs/wiki/Wiki)
+This tutorial will make you familiar with how to use and manage wikis as part of your Workstation.
  
