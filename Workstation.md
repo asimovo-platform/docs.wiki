@@ -8,7 +8,7 @@ After logging, the following page greets you. This is the home page of your Work
 
 &nbsp;
 ### Assets
-An asset is any element that you can use in a simulation. There are three categories of assets: robots, environments and components.
+An asset is any element that you can use in a simulation. On Asimovo, we differentiate three categories of assets: robots, environments and components.
 
 On the left bar you can overview the assets that belong to your Workstation. By choosing **Robots** you can view and manage your robot assets, by choosing **Environments** you can view and manage your environment assets and by choosing **Components** you can view and manage your component assets.
 
@@ -46,8 +46,3 @@ For more information about simulations, please see the tutorial: [Simulations](h
 &nbsp;
 ### Next tutorial - [Assets](https://github.com/asimovo-platform/docs/wiki/Assets)
 See our next tutorial about assets. This tutorial will make you familiar with how to use and manage assets in the Asimovo RoboDevOps Cloud Platform.
-
-&nbsp;
----
-
-We hope you enjoyed this tutorial and learned useful information about the Asimovo RoboDevOps Cloud Platform. To get started using the platform please go to [https://asimovo.com/getting-started](https://asimovo.com/getting-started/). For more information please visit our website [https://asimovo.com](https://asimovo.com) or contact us by email on [info@asimovo.com](info@asimovo.com).
