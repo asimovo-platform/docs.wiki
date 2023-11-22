@@ -2,7 +2,7 @@ In this tutorial you will understand how to use Manifest Files in Asimovo
 
 ### Introduction
 
-A manifest file is a metadata file that provides essential information about an asset used in a simulation environment. In Asimovo an asset can be a robot, an environment, or a component. The manifest file helps Asimovo to understand the properties, compatibility, and other details of the asset.
+A manifest file in Asimovo is a metadata file that provides essential information about an asset used in a simulation environment. In Asimovo an asset can be a robot, an environment, or a component. The manifest file helps Asimovo to understand the properties, compatibility, and other details of the asset.
 
 Here's an example of a manifest file in YAML format:
 
@@ -46,6 +46,7 @@ Here's an example of a manifest file in YAML format:
 
  **Edit a Manifest File:** To update an asset's properties, edit the corresponding fields in the manifest file and update the lastEdited timestamp.
 
- **Compatibility Check:** Before using an asset in your simulation, check the ROS-compatibility and simulator-compatibility fields to ensure it works with your setup.
+ **Compatibility Check:** Before using an asset in your simulation, check the ROS-compatibility and simulator-compatibility fields to ensure it works with your setup. This is only an indicator, actually 
 
- **Asset Visualization:** Use the image_filenames field to find and display images of the asset in the Asimovo UI.
+ **Asset Visualization:** Use the image_filenames field to find and display images of the asset in the Asimovo UI. 
+This images should be stored in a folder named asset_images. It can include screenshots from simulations showcasing the robot, environment or component, or any kind of image that represents the asset.
