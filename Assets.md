@@ -1,6 +1,6 @@
 In this tutorial, you will learn how to use and manage assets in the Asimovo RoboDevOps Cloud Platform.
 
-An asset is a folder (or folder structure with files included) that includes a yaml-file called the **manifest file** to be recognized by our platform. Any types of files can be uploaded as part of an asset, but to function within the simulation environment the assets to be included in a simulation need to be ROS packages.
+An asset is a folder (or folder structure with files included) that includes a yaml-file called the[Manifest File](https://github.com/asimovo-platform/docs/wiki/Manifest-file) to be recognized by our platform. Any types of files can be uploaded as part of an asset, but to function within the simulation environment the assets to be included in a simulation need to be ROS packages.
 
 
 &nbsp;
@@ -31,9 +31,4 @@ The following tutorial will make you familiar with how to manage your assets: [A
 &nbsp;
 ### Next tutorial - [Simulations](https://github.com/asimovo-platform/docs/wiki/Simulations)
 See our next tutorial about Simulations. This tutorial will make you familiar with how to run and manage simulations in the Asimovo RoboDevOps Cloud Platform.
-
-&nbsp;
----
-
-We hope you enjoyed this tutorial and learned useful information about the Asimovo RoboDevOps Cloud Platform. To get started using the platform please go to [https://asimovo.com/getting-started](https://asimovo.com/getting-started/). For more information please visit our website [https://asimovo.com](https://asimovo.com) or contact us by email on [info@asimovo.com](info@asimovo.com).
 
