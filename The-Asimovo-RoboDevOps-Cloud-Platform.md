@@ -60,7 +60,4 @@ Our platform is launching soon. Access at the moment is only for our Beta custom
 ### Next tutorial - [Quickstart guide](https://github.com/asimovo-platform/docs/wiki/Quickstart-guide)
 See our next tutorial about how to get started using our product. This tutorial will make you familiar with the core functionalities of the platform by guiding you through the process of setting up and starting your first simulation.
 
-&nbsp;
----
 
-We hope you enjoyed this tutorial and learned useful information about the Asimovo RoboDevOps Cloud Platform. To get started using the platform please go to [https://asimovo.com/getting-started](https://asimovo.com/getting-started/). For more information please visit our website [https://asimovo.com](https://asimovo.com) or contact us by email on [info@asimovo.com](info@asimovo.com).
