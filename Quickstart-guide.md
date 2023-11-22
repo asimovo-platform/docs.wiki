@@ -27,7 +27,7 @@ On the sidebar you can access the robot, environment and component assets that b
 
 ### Adding assets
 
-As the first step to start your simulation you will download some assets to be available at your Workstation. In this tutorial we will use the Public Asset Library to add assets to your Workstation. To add assets from the Public Asset Library click on the **New Asset** button located on the top menu.
+As the first step to start your simulation you will download some assets to be available at your Workstation. In this tutorial we will use the Asset Library to add assets to your Workstation. To add assets from the Asset Library click on the **New Asset** button located on the top menu.
 
 
 A new window opens where you can select robot, environment and component assets to be added to your Workstation.
@@ -83,8 +83,3 @@ Now you are familiar with the process of starting a simulation with assets downl
 &nbsp;
 ### Next tutorial - [Glossary](https://github.com/asimovo-platform/docs/wiki/Glossary)
 With the next section of the tutorials you can start discovering the functionalities of the Asimovo RoboDevOps Cloud Platform in more detail. You will learn about the [Glossary](https://github.com/asimovo-platform/docs/wiki/Glossary) page of the platform in the next tutorial.
-
-&nbsp;
----
-
-We hope you enjoyed this tutorial and learned useful information about the Asimovo RoboDevOps Cloud Platform. To get started using the platform please go to [https://asimovo.com/getting-started](https://asimovo.com/getting-started/). For more information please visit our website [https://asimovo.com](https://asimovo.com) or contact us by email on [info@asimovo.com](info@asimovo.com).
