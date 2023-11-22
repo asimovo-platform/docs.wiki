@@ -34,5 +34,5 @@ You can choose to save the results of your simulation. In the Asimovo platform, 
 For more information about results, please see the following tutorial: [Results](https://github.com/asimovo-platform/docs/wiki/Results).
 
 &nbsp;
-### Next tutorial - [Wiki](https://github.com/asimovo-platform/docs/wiki/Wiki)
-This tutorial will make you familiar with how to use and manage wikis as part of your Workstation.
+### Next tutorial - [Collaboration](https://github.com/asimovo-platform/docs/wiki/Collaborate-in-Real%E2%80%90Time)
+This tutorial will make you familiar with how to share and collaborate your project with other users in Asimovo.
