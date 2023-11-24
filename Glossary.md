@@ -13,6 +13,10 @@ Below you will find a list of terms used by Asimovo and their explanation in alp
 
      Each asset can contain a tag for complexity. Complexity is measured in ‘low’, ‘medium’ or ‘high’.
 
+* **Platform Configuration**
+
+     A platform configuration is ROS version and the Gazebo version chosen for running the simulation.
+
 * **Simulation Configuration**
 
      A simulation configuration is the collection of assets, launch files and platform configuration. A sim config is needed to run a simulation workstation. 
