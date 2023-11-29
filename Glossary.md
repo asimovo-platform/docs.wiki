@@ -7,7 +7,7 @@ Below you will find a list of terms used by Asimovo and their explanation in alp
 
      The Asset Library is a repository of assets available for public use. It includes robots, environments and components that anyone can use.
 
-* *(Private Assets**
+* **Private Assets**
 
      The private assets refer to the assets included in your workstation that are not publicicly accesible. This includes assets from the Asset Library that you have either added or modified, assets created within the platform, and files uploaded from your local computer. 
 The private assets will be part of the future sharing and collaboration functions.
