@@ -3,11 +3,14 @@ Below you will find a list of terms used by Asimovo and their explanation in alp
 
      An asset is something you can add to your simulation. They can be the robots that you are working on, the environments these robots are living in, or any other component that can be a part of what you make.
 
-* **(Private & Public) Asset Library**
+* **Asset Library**
 
-    The asset library is a repository for all assets. 
+     The Asset Library is a repository of assets available for public use. It includes robots, environments and components that anyone can use.
 
-     A user has access to both the assets in their own private asset library and a public asset library. The public asset library contains assets anyone can use. The private asset library is a prototype for future sharing and collaboration functions.
+* *(Private Assets**
+
+     The private assets refer to the assets included in your workstation that are not publicicly accesible. This includes assets from the Asset Library that you have either added or modified, assets created within the platform, and files uploaded from your local computer. 
+The private assets will be part of the future sharing and collaboration functions.
 
 * **Complexity**
 
