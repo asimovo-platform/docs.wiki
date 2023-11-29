@@ -54,7 +54,7 @@ You can share your own assets with others. You can do so by sharing them with sp
 &nbsp;
 ### How to get started
 
-Our platform is launching soon. Access at the moment is only for our Beta customers. Please contact us if you want a trial account by sending us an email to [info@asimovo.com](info@asimovo.com) or going to the site [https://asimovo.com/getting-started](https://asimovo.com/getting-started/).
+Our platform is launching soon. Please contact us if you want a trial account by sending us an email to [info@asimovo.com](info@asimovo.com) or going to the site [https://asimovo.com/getting-started](https://asimovo.com/getting-started/).
 
 &nbsp;
 ### Next tutorial - [Quickstart guide](https://github.com/asimovo-platform/docs/wiki/Quickstart-guide)
